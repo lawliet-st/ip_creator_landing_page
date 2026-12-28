@@ -1,417 +1,269 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>霄凌.Lawliet｜AI 效能架構師 × HR 顧問 × 企業內訓講師</title>
-<meta name="description" content="霄凌 Lawliet Huang｜經濟部認證 AI 應用規劃師（中級）、Azure AI-900、CPEA 策略性人力資源管理師。企業 AI 導入、HR 策略顧問與企業內訓。Threads／IG @lawliet_huang。" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>霄凌 Lawliet｜企業內訓、AI 導入、HR 顧問</title>
+<meta name="description" content="霄凌 Lawliet Huang。懂 AI 的 HR，做企業內訓、AI 導入與 HR 顧問，也在 Threads 與 Instagram 寫職場上沒人說破的事。">
+<link rel="canonical" href="https://ip-creator-landing-page.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="霄凌 Lawliet｜讓 AI 處理重複，讓人做只有人能做的事">
+<meta property="og:description" content="企業內訓、AI 導入、HR 顧問，還有職場上沒人說破的事。">
+<meta property="og:url" content="https://ip-creator-landing-page.vercel.app/">
+<meta property="og:image" content="https://ip-creator-landing-page.vercel.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F1E9DA">
+<link rel="icon" type="image/svg+xml" href="img/icon.svg">
+<link rel="preload" as="image" href="img/planes.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#FAF9F6; --bg2:#F3F1EC; --card:#FFFFFF; --ink:#15171C; --ink2:#4A4E57; --mute:#8A8E97;
-  --line:#E6E2D9; --gold:#A8834F; --gold2:#C9A86A; --navy:#1E2A44; --soft:#EFEAE0;
-  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
-  --r:20px; --shadow:0 1px 2px rgba(20,22,28,.04),0 12px 32px -12px rgba(20,22,28,.12);
+:root{--paper:#F1E9DA;--sheet:#FBF7EE;--ink:#0F2629;--soft:#46595A;--teal:#0C4A53;--red:#CF3318;--dusk:#E8A66C;--rule:#0F262926;
+--sans:"Archivo","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--pad:clamp(16px,2.78vw,56px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.8 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;background:var(--sheet);padding:8px 14px;z-index:9}
+h1,h2,h3{font-weight:900;line-height:1.25;letter-spacing:.01em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,66px);line-height:1.18}
+.shell{padding-inline:var(--pad);max-width:1560px;margin-inline:auto}
+.spread{padding-block:clamp(76px,9vw,150px)}
+.note{color:var(--soft);font-size:15px}
+.num{font-family:"Archivo",sans-serif;font-stretch:110%;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+
+/* 頁首 */
+.bar{position:sticky;top:0;z-index:5;background:var(--paper)}
+.bar .shell{display:flex;align-items:center;gap:28px;min-height:62px}
+.name{font-weight:900;font-size:18px;text-decoration:none;margin-right:auto;white-space:nowrap}
+.bar nav{display:flex;gap:26px}
+.bar nav a{text-decoration:none;font-size:15px;font-weight:500;padding:8px 0;border-bottom:2px solid transparent}
+.bar nav a:hover,.bar nav a[aria-current]{border-color:var(--red)}
+.btn{display:inline-block;background:var(--ink);color:var(--sheet);text-decoration:none;font:700 16px/1.3 var(--sans);padding:14px 24px;border:2px solid var(--ink);cursor:pointer}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn.line{background:none;color:var(--ink)}.btn.line:hover{background:var(--ink);border-color:var(--ink);color:var(--sheet)}
+.bar .btn{padding:9px 18px;font-size:15px}
+
+.more{display:none;position:relative}
+.more summary{list-style:none;cursor:pointer;font-weight:700;font-size:15px;padding:10px 0 10px 4px}.more summary::-webkit-details-marker{display:none}
+.more div{position:absolute;right:0;top:100%;background:var(--ink);color:var(--sheet);padding:10px 0;min-width:148px}
+.more a{display:block;text-decoration:none;padding:11px 22px;font-weight:500}
+
+/* 主視覺 */
+.hero svg{width:100%;height:auto;overflow:visible}
+.art-m,.end-m{display:none}
+.sky,.man{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.four li{white-space:nowrap}
+.four{display:flex;justify-content:space-between;list-style:none;padding:20px 0 0;font-weight:700}
+.four a{text-decoration:none;letter-spacing:.24em;margin-right:-.24em;font-size:16px;padding:6px 0;border-bottom:2px solid transparent}
+.four a:hover{border-color:var(--red)}
+.say{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,5vw,90px);align-items:end;padding-top:clamp(40px,5vw,80px)}
+.say h1{font-size:clamp(34px,4.25vw,66px);line-height:1.22}
+.say p{max-width:34em}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+
+/* 故事 */
+.stories{background:var(--teal);color:#F6EFE1}
+.stories .top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,90px);align-items:end}
+.stories .note{color:#BFD3D1}
+.stories h2 .num{color:#FFB98A;font-weight:900}
+.list{list-style:none;padding:0;margin-top:clamp(36px,4.5vw,68px);position:relative}
+.list a{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:clamp(14px,3vw,48px);align-items:baseline;text-decoration:none;padding:20px 56px 20px 0;border-top:1px solid #F6EFE133}
+.list li:last-child a{border-bottom:1px solid #F6EFE133}
+.list .num{font-size:clamp(22px,2.3vw,34px);line-height:1.1;color:#FFB98A}
+.list .num small{font:500 14px var(--sans);color:#BFD3D1;margin-left:8px;letter-spacing:0}
+.list q{quotes:none;font-weight:700;font-size:clamp(19px,2vw,29px);line-height:1.5}
+.list a:hover q,.list a:focus-visible q{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px;text-decoration-color:#FF7A55}
+.plane{position:absolute;right:0;top:0;width:38px;height:30px;transition:transform .55s cubic-bezier(.3,1.2,.4,1);pointer-events:none}
+
+/* 影片 */
+.films{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.8vw,28px);margin-top:clamp(32px,4vw,60px);list-style:none;padding:0}
+.films a{text-decoration:none;display:block}
+.films img{width:100%;aspect-ratio:9/16;object-fit:cover;background:var(--ink)}
+.films b{display:block;font-size:19px;line-height:1.5;margin-top:14px}
+.films a:hover b{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px;text-decoration-thickness:2px}
+
+/* 合作 */
+.work{background:var(--sheet)}
+.train{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,90px);margin-top:clamp(36px,4.5vw,68px);align-items:start}
+.pics{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;align-items:end}
+.pics img{width:100%;object-fit:cover}.pics img:first-child{aspect-ratio:4/5}.pics img:last-child{aspect-ratio:3/4}
+h3{font-size:clamp(25px,2.5vw,38px)}
+.train h3+p,.two h3+p{margin-top:12px}
+.dates{list-style:none;padding:0;margin:28px 0 30px}
+.dates li{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
+.dates b{display:block;line-height:1.5}
+.dates span{color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,90px);margin-top:clamp(56px,6vw,96px);border-top:3px solid var(--ink);padding-top:34px}
+.two ul{padding-left:1.2em;margin:16px 0 24px}
+.two li::marker{color:var(--red)}
+
+/* 證照 */
+.cert{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,5vw,90px)}
+.cert dl{display:grid;gap:26px}
+.cert dt{font-weight:900;font-size:20px}
+.cert dd{margin:2px 0 0;color:var(--soft)}
+
+/* 品牌 */
+.own{display:grid;grid-template-columns:1fr 1fr}
+.own>div{padding:clamp(40px,5.5vw,96px) var(--pad);min-height:clamp(440px,44vw,680px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
+.aicn{background:var(--dusk)}
+.aicn img{width:112px;margin-bottom:auto}
+.studio{color:#fff;background:linear-gradient(180deg,#0f0a2c22 30%,#0f0a2ce8),url(img/stage.webp) 48% 20%/cover}
+.own h2{font-size:clamp(30px,3.6vw,54px)}
+.own p{margin:12px 0 24px;max-width:32em}
+.studio .btn{background:#fff;color:var(--ink);border-color:#fff}.studio .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+/* 結尾 */
+.end .talk{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,90px);align-items:end}
+.end .act{margin-top:0}
+.end svg{width:100%;height:auto;margin-top:clamp(48px,6vw,90px)}
+footer{padding:22px 0 34px;font-size:15px;color:var(--soft)}
+footer .shell{display:flex;flex-wrap:wrap;gap:8px 26px}
+footer span{margin-right:auto}
+
+@media(max-width:900px){
+ .bar nav{display:none}.more{display:block}.bar .shell{gap:18px}
+ .say,.stories .top,.train,.two,.cert,.own,.end .talk{grid-template-columns:1fr;align-items:start}
+ .films{grid-template-columns:repeat(4,64vw);overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) 14px;scroll-snap-type:x proximity;scroll-padding-left:var(--pad)}
+ .films li{scroll-snap-align:start}.aicn img{margin-bottom:56px}
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-.eyebrow{font-family:"Inter",sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:600;display:flex;align-items:center;gap:12px}
-.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold)}
-h2.title{font-family:var(--serif);font-weight:700;font-size:clamp(28px,3.6vw,44px);line-height:1.3;margin:14px 0 18px;letter-spacing:.01em}
-.lead{color:var(--ink2);font-size:17px;max-width:640px}
-section{padding:110px 0}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:.25s ease;border:1px solid transparent;cursor:pointer}
-.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{background:var(--navy);transform:translateY(-2px)}
-.btn-line{border-color:var(--ink);color:var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
-.btn svg{width:16px;height:16px}
-
-/* nav */
-nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;background:rgba(250,249,246,.72);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid transparent}
-nav.scrolled{border-bottom-color:var(--line)}
-.nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.02em}.logo span{color:var(--gold)}
-.menu{display:flex;gap:30px;font-size:14px;color:var(--ink2)}.menu a:hover{color:var(--ink)}
-.nav-cta{padding:10px 20px;font-size:14px}
-@media(max-width:900px){.menu{display:none}}
-
-/* hero */
-.hero{padding:150px 0 90px;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:720px;height:720px;background:radial-gradient(circle,rgba(201,168,106,.20),transparent 62%);pointer-events:none}
-.hero::after{content:"";position:absolute;left:-200px;bottom:-260px;width:620px;height:620px;background:radial-gradient(circle,rgba(30,42,68,.08),transparent 65%);pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center;position:relative;z-index:1}
-.hero h1{font-family:var(--serif);font-weight:900;font-size:clamp(38px,5.4vw,68px);line-height:1.18;letter-spacing:.01em;margin:22px 0 24px}
-.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,rgba(201,168,106,.38) 62%)}
-.hero .roles{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:30px}
-.chip{font-size:13px;padding:7px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink2)}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
-.portrait{position:relative}
-.portrait .frame{aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:linear-gradient(160deg,#ECE6DA,#DCD3C2);box-shadow:var(--shadow)}
-.portrait img{width:100%;height:100%;object-fit:cover}
-.float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);font-size:13px;color:var(--ink2);line-height:1.4}
-.float b{display:block;font-family:"Inter",sans-serif;font-size:24px;color:var(--ink);font-weight:700}
-.f1{left:-34px;bottom:56px}.f2{right:-22px;top:42px}
-@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:48px}.f1{left:12px}.f2{right:12px}.portrait{max-width:420px}}
-
-/* stats */
-.stats{padding:0 0 30px}
-.stat-row{display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow)}
-.stat{padding:30px 28px;border-right:1px solid var(--line)}.stat:last-child{border-right:none}
-.stat .num{font-family:"Inter",sans-serif;font-weight:700;font-size:clamp(28px,3vw,38px);letter-spacing:-.02em}
-.stat .num small{font-size:.55em;color:var(--gold);margin-left:2px}
-.stat .lab{font-size:14px;color:var(--ink2);margin-top:4px}
-.stat-note{font-size:12px;color:var(--mute);margin-top:12px;text-align:right}
-@media(max-width:820px){.stat-row{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:none}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-
-/* about / roles */
-.roles-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
-.role{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;transition:.3s}
-.role:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.role .idx{font-family:"Inter",sans-serif;font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.1em}
-.role h3{font-family:var(--serif);font-size:21px;margin:14px 0 4px}
-.role .sub{font-size:13px;color:var(--mute);margin-bottom:12px}
-.role p{font-size:14.5px;color:var(--ink2)}
-@media(max-width:980px){.roles-grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.roles-grid{grid-template-columns:1fr}}
-
-/* teaching */
-.alt{background:var(--bg2)}
-.teach-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
-.timeline{position:relative;border-left:1px solid var(--line);margin-left:6px}
-.tl{position:relative;padding:0 0 34px 34px}.tl:last-child{padding-bottom:0}
-.tl::before{content:"";position:absolute;left:-6px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--bg2);border:2px solid var(--gold)}
-.tl .yr{font-family:"Inter",sans-serif;font-weight:700;font-size:14px;color:var(--gold);letter-spacing:.08em}
-.tl h4{font-size:19px;font-weight:700;margin:4px 0 4px;line-height:1.5}
-.tl .org{font-size:14.5px;color:var(--ink2)}
-.tl .tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;background:var(--navy);color:#fff;margin-top:8px}
-.topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-@media(max-width:900px){.teach-grid{grid-template-columns:1fr;gap:40px}}
-
-/* certs */
-.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.cert{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;position:relative;overflow:hidden}
-.cert::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:var(--soft)}
-.cert .ic{width:44px;height:44px;border-radius:12px;background:var(--ink);color:var(--gold2);display:grid;place-items:center;position:relative;z-index:1}
-.cert .ic svg{width:22px;height:22px}
-.cert h3{font-size:17px;font-weight:700;margin:18px 0 14px;position:relative;z-index:1}
-.cert ul{list-style:none;position:relative;z-index:1}
-.cert li{font-size:15px;padding:10px 0;border-top:1px solid var(--line);display:flex;gap:10px;align-items:flex-start}
-.cert li::before{content:"";flex:0 0 6px;height:6px;border-radius:50%;background:var(--gold);margin-top:10px}
-@media(max-width:900px){.cert-grid{grid-template-columns:1fr}}
-
-/* services */
-.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
-.svc{border-radius:var(--r);padding:36px 30px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column}
-.svc.feature{background:var(--ink);color:#fff;border-color:var(--ink)}
-.svc.feature p,.svc.feature li{color:#C9CCD3}
-.svc .no{font-family:"Inter",sans-serif;font-size:13px;color:var(--gold2);letter-spacing:.12em;font-weight:600}
-.svc h3{font-family:var(--serif);font-size:23px;margin:14px 0 10px}
-.svc p{font-size:15px;color:var(--ink2);margin-bottom:16px}
-.svc ul{list-style:none;margin-bottom:24px;flex:1}
-.svc li{font-size:14.5px;color:var(--ink2);padding:6px 0 6px 18px;position:relative}
-.svc li::before{content:"—";position:absolute;left:0;color:var(--gold)}
-.svc .btn{align-self:flex-start;padding:11px 20px;font-size:14px}
-.svc.feature .btn{background:#fff;color:var(--ink)}
-@media(max-width:980px){.svc-grid{grid-template-columns:1fr}}
-
-/* social */
-.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
-.soc{border-radius:24px;padding:38px 34px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:18px}
-.soc-head{display:flex;align-items:center;gap:14px}
-.soc-logo{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff}
-.soc-logo svg{width:26px;height:26px}
-.th .soc-logo{background:#101010}
-.ig .soc-logo{background:linear-gradient(135deg,#F5B14C,#E1306C 55%,#8A3AB9)}
-.soc-head b{display:block;font-size:19px}.soc-head span{font-size:14px;color:var(--mute)}
-.soc .big{font-family:"Inter",sans-serif;font-size:42px;font-weight:700;letter-spacing:-.02em;line-height:1}
-.soc .big small{font-size:15px;color:var(--ink2);font-weight:500;margin-left:8px;letter-spacing:0;font-family:var(--sans)}
-.soc p{color:var(--ink2);font-size:15.5px}
-.soc .pts{display:flex;flex-wrap:wrap;gap:8px}
-.soc .btn{align-self:flex-start}
-.brand-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:48px}
-.brand{display:flex;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
-.brand-logo{width:128px;height:auto;flex:none;border-radius:20px}
-.brand-logo.note{height:128px;display:grid;place-items:center;background:linear-gradient(135deg,#1c1c22,#3a3a46);color:var(--gold2,#d9b46a)}
-.brand-logo.note svg{width:56px;height:56px}
-.brand-body{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.brand-tag{font-size:13px;color:var(--gold);font-weight:600;letter-spacing:.08em}
-.brand h3{font-family:var(--serif);font-size:22px;margin:0}
-.brand p{font-size:15px;color:var(--ink2);margin:0}
-@media(max-width:980px){.brand-grid{grid-template-columns:1fr}}
-@media(max-width:560px){.brand{flex-direction:column;align-items:flex-start}}
-.mini-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.mini{display:flex;align-items:center;gap:10px;padding:12px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);font-size:14px;color:var(--ink2);transition:.2s}
-.mini:hover{border-color:var(--ink);color:var(--ink)}
-.mini img{width:22px;height:22px;object-fit:contain}
-@media(max-width:860px){.social-grid{grid-template-columns:1fr}}
-
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px}
-.gallery-item{border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:var(--soft);position:relative}
-.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gallery-item:hover img{transform:scale(1.05)}
-.gallery-caption{position:absolute;left:10px;bottom:10px;font-size:12px;color:#fff;background:rgba(21,23,28,.55);padding:3px 10px;border-radius:999px}
-@media(max-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
-
-/* contact */
-.contact{padding:110px 0}
-.cta-box{background:var(--ink);color:#fff;border-radius:32px;padding:72px 64px;position:relative;overflow:hidden;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
-.cta-box::before{content:"";position:absolute;right:-120px;top:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(201,168,106,.35),transparent 65%)}
-.cta-box h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,42px);line-height:1.3;margin:14px 0 14px;position:relative}
-.cta-box p{color:#B9BDC6;position:relative}
-.cta-actions{display:flex;flex-direction:column;gap:12px;position:relative}
-.cta-actions .btn{justify-content:center}
-.cta-box .btn-gold{background:var(--gold2);color:var(--ink)}.cta-box .btn-gold:hover{background:#fff}
-.cta-box .btn-ghost{border-color:rgba(255,255,255,.35);color:#fff}.cta-box .btn-ghost:hover{background:rgba(255,255,255,.08)}
-@media(max-width:860px){.cta-box{grid-template-columns:1fr;padding:48px 28px}}
-
-footer{padding:36px 0 50px;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
-.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media(max-width:560px){.wrap{padding:0 18px}section{padding:80px 0}.hero{padding-top:120px}}
+@media(max-width:640px){
+ body{font-size:16.5px}h2{font-size:clamp(28px,7.7vw,38px)}
+ .art-d,.end-d{display:none}.art-m,.end-m{display:block}
+ .say h1{font-size:clamp(28px,8.1vw,40px)}
+ .four{padding-top:12px}.four a{letter-spacing:.06em;margin-right:0;font-size:15px;padding:10px 0}
+ .list a{grid-template-columns:1fr;gap:4px;padding:18px 44px 18px 0}
+ .plane{width:30px;height:24px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
+<body id="top">
+<a class="skip" href="#stories">跳到內容</a>
+<header class="bar"><div class="shell">
+  <a class="name" href="#top">霄凌 Lawliet</a>
+  <nav aria-label="主選單"><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#certs">證照</a><a href="#own">品牌</a></nav>
+  <a class="btn" href="#contact">談合作</a>
+  <details class="more"><summary>選單</summary><div><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#certs">證照</a><a href="#own">品牌</a></div></details>
+</div></header>
 
-<nav id="nav">
-  <div class="wrap nav-in">
-    <a href="#top" class="logo">霄凌<span>.</span>Lawliet</a>
-    <div class="menu">
-      <a href="#about">關於</a><a href="#teaching">授課經歷</a><a href="#certs">專業認證</a><a href="#services">服務</a><a href="#social">社群</a><a href="#brands">品牌</a>
-    </div>
-    <a href="#contact" class="btn btn-dark nav-cta">邀請合作</a>
+<main>
+<section class="hero"><div class="shell">
+  <svg class="art-d" viewBox="40 0 1360 636" aria-hidden="true" focusable="false"><defs><clipPath id="c-art-d"><path d="M40 342V70H115.7V167.7H216.1V70H291.8V342H216.1V240.1H115.7V342ZM423.7 346.7Q382.9 346.7 355.4 332.3Q327.8 317.9 313.7 289.8Q299.7 261.6 299.7 220.5V70H375.4V217.6Q375.4 246.2 387.8 263.1Q400.2 280 423.6 280Q447.2 280 459.7 263.1Q472.2 246.2 472.2 217.6V70H547.9V220.5Q547.9 261.6 533.8 289.8Q519.8 317.9 492.2 332.3Q464.6 346.7 423.7 346.7ZM555.5 342V70H668.8L693 167.9Q695.1 174.8 697.6 186.1Q700.1 197.4 702.6 209.6Q705.2 221.8 707 231.4H709.4Q711 223.4 713.5 212.3Q715.9 201.3 718.5 189.4Q721.2 177.5 723.5 167.9L747.7 70H857.3V342H783V232.4Q783 219.9 783.2 205.9Q783.4 191.9 783.6 178.8Q783.9 165.8 783.9 156.8H781.3Q779.6 165.4 777.1 176.8Q774.6 188.3 772.1 199.4Q769.5 210.6 767.2 218.7L735.2 342H672.5L640.3 218.7Q637.6 208.1 634.8 196.6Q632 185 629.9 174.4Q627.7 163.8 626.3 157H623.7Q624 164.9 624.2 177.4Q624.5 189.8 624.6 204.1Q624.8 218.4 624.8 232.4V342ZM864.9 342 960.3 70H1045.6L1141 342H1060.2L1048.8 305H954L942.8 342ZM974 240.3H1028.9L1015.6 195.5Q1014.5 191.7 1012.9 185.7Q1011.3 179.8 1009.5 172.7Q1007.7 165.6 1006 158.6Q1004.3 151.7 1002.9 146.1H1000.5Q998.8 153 996.5 161.9Q994.1 170.8 991.8 179.7Q989.4 188.6 987.4 195.5ZM1148.7 342V70H1214L1305.4 176.5Q1307.8 179.4 1311.9 184.9Q1316 190.4 1320.3 196.2Q1324.7 202 1327.6 206.1L1330.1 205.8Q1330 197.8 1330 187.8Q1330 177.8 1330 170.5V70H1400.1V342H1335.4L1243.2 234.2Q1237 226.9 1231.1 219.4Q1225.1 211.9 1221.1 206.4L1218.7 206.7Q1218.9 213.1 1218.9 222.1Q1218.9 231 1218.9 238.4V342ZM40 626V354H306.8V420.6H139.1V466.8H285V532.1H139.1V626ZM316.8 626V354H415.9V626ZM426.2 626V354H646.3Q678.7 354 700.4 366.5Q722.1 379 733 399.2Q743.9 419.4 743.9 442.7Q743.9 469.5 731 490.3Q718.1 511.1 694.4 523.6L751.4 626H639.8L595.9 538.2H525.3V626ZM525.3 473.7H615.7Q627.1 473.7 634.9 466.3Q642.7 458.9 642.7 446.1Q642.7 437.8 639.1 431.8Q635.5 425.8 629.5 422.5Q623.5 419.2 615.7 419.2H525.3ZM924.5 630.7Q890.4 630.7 860.9 626.6Q831.4 622.4 809.1 612.4Q786.8 602.3 774.1 584.3Q761.5 566.3 761.5 539Q761.5 538.2 761.5 536.8Q761.5 535.5 761.9 533.9H857.3Q856.9 535.5 856.9 536.8Q856.9 538.2 856.9 539.4Q856.9 551.3 864.2 557.6Q871.5 563.9 884.7 566.1Q897.9 568.3 914.9 568.3Q921.6 568.3 928.9 568.1Q936.3 567.9 943.2 566.9Q950.1 565.9 955.7 563.9Q961.3 562 964.6 558.6Q968 555.2 968 550.1Q968 542.8 959.5 538.7Q951.1 534.5 936.6 531.9Q922.2 529.3 904.3 527Q886.5 524.7 867.3 521.3Q848 517.8 830.2 512Q812.3 506.2 797.9 496.6Q783.5 486.9 775 472.1Q766.6 457.3 766.6 436.2Q766.6 412.5 778.6 395.9Q790.7 379.3 811.4 369Q832.2 358.7 859 354Q885.7 349.3 914.9 349.3Q944.8 349.3 971 354Q997.2 358.7 1017.3 368.8Q1037.5 378.8 1049 394.7Q1060.5 410.7 1060.7 433.1V437.8H966.1V436.2Q966.1 428.7 961.3 422.5Q956.6 416.2 946.2 412.4Q935.7 408.6 918.7 408.6Q901.9 408.6 890.6 410.9Q879.2 413.3 873.7 417.5Q868.2 421.6 868.2 426.3Q868.2 433.6 876.7 437.9Q885.1 442.2 899.5 444.9Q914 447.5 931.8 449.8Q949.7 452.1 968.9 455.2Q988.1 458.4 1006 463.8Q1023.8 469.2 1038.3 478.5Q1052.7 487.7 1061.2 501.6Q1069.6 515.6 1069.6 535.9Q1069.6 569.5 1050.6 590.4Q1031.7 611.4 998.9 621.1Q966 630.7 924.5 630.7ZM1190.5 626V426.5H1079.9V354H1400V426.5H1289.6V626Z"/></clipPath><clipPath id="p-art-d"><rect x="0" y="-60" width="1440" height="686"/></clipPath></defs><g clip-path="url(#c-art-d)"><image class="sky" href="img/planes.webp" x="0" y="-70" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g><g clip-path="url(#p-art-d)"><image class="man" href="img/lawliet.webp" x="570" y="2" width="329" height="782"/></g></svg><svg class="art-m" viewBox="14 0 362 404" aria-hidden="true" focusable="false"><defs><clipPath id="c-art-m"><path d="M14 216V44H38.7V105.5H50.4V44H75V216H50.4V138H38.7V216ZM109.5 217.6Q94 217.6 86.7 205.5Q79.3 193.4 79.3 170V44H103.4V168.6Q103.4 172.9 103.8 176.9Q104.1 180.8 105.4 183.4Q106.7 185.9 109.5 185.9Q112.4 185.9 113.7 183.4Q114.9 180.9 115.2 176.9Q115.6 172.9 115.6 168.6V44H139.7V170Q139.7 193.4 132.3 205.5Q125 217.6 109.5 217.6ZM144 216V44H181.8L192.2 148.9L202.5 44H240.7V216H218V92.1L203.7 216H181.5L166.4 92.1V216ZM245 216 257 44H299L310.8 216H287.3L285.6 188.2H270.6L269.1 216ZM272.4 160.8H283.7L278.2 73.3H277.1ZM315.1 216V44H340.6L352 126.4V44H376V216H351.8L339.4 130V216ZM14 396V224H81.3V257.5H47.9V284.9H79.6V318H47.9V396ZM87.2 396V224H119.8V396ZM125.6 396V224H177.3Q190.2 224 196.8 230Q203.4 236 205.7 246.8Q207.9 257.6 207.9 272.2Q207.9 286.3 204.4 294.7Q200.9 303.1 191.3 306.3Q199.2 307.9 202.4 314.3Q205.6 320.8 205.6 330.9V396H172.4V328.7Q172.4 321.1 169.4 319.3Q166.4 317.5 159.7 317.5V396ZM159.9 287.7H168Q175 287.7 175 272.2Q175 262.1 173.5 259Q171.9 255.9 167.7 255.9H159.9ZM257.2 397.6Q234.2 397.6 224 385.8Q213.8 374.1 213.8 348.5V331.7H247.1V353.2Q247.1 359.2 248.9 362.5Q250.6 365.9 255 365.9Q259.6 365.9 261.4 363.2Q263.2 360.4 263.2 354.2Q263.2 346.3 261.6 340.9Q260.1 335.6 256.3 330.8Q252.5 325.9 245.9 319.5L230.7 304.8Q213.8 288.5 213.8 267.5Q213.8 245.5 223.8 234Q233.8 222.4 252.7 222.4Q275.9 222.4 285.6 235Q295.3 247.7 295.3 273.4H261.1V261.5Q261.1 258 259.1 256.1Q257.1 254.1 253.8 254.1Q249.8 254.1 247.9 256.4Q246 258.7 246 262.3Q246 265.9 248 270.1Q249.9 274.3 255.5 279.8L274.9 298.9Q280.8 304.5 285.6 310.8Q290.5 317.1 293.5 325.5Q296.5 333.8 296.5 345.9Q296.5 370.1 287.7 383.8Q278.9 397.6 257.2 397.6ZM322.3 396V257H302.3V224H376V257H356V396Z"/></clipPath><clipPath id="p-art-m"><rect x="0" y="-60" width="390" height="456"/></clipPath></defs><g clip-path="url(#c-art-m)"><image class="sky" href="img/planes.webp" x="-165" y="14" width="721" height="402" preserveAspectRatio="xMidYMid slice"/></g><g clip-path="url(#p-art-m)"><image class="man" href="img/lawliet.webp" x="119" y="30" width="162" height="384"/></g></svg>
+  <ul class="four"><li><a href="#training">企業內訓</a></li><li><a href="#ai">AI 導入</a></li><li><a href="#hr">HR 顧問</a></li><li><a href="#stories">職場故事</a></li></ul>
+  <div class="say">
+    <h1>讓 AI 處理重複，<br>讓人做只有人能做的事。</h1>
+    <div><p>我是霄凌（Lawliet Huang），一個懂 AI 的 HR。我幫公司把 AI 用進日常工作，也在 Threads 和 Instagram 說職場上沒人說破的事。</p>
+    <div class="act"><a class="btn" href="#contact">談合作</a><a class="btn line" href="#stories">先看我寫的故事</a></div></div>
   </div>
-</nav>
+</div></section>
 
-<header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="rv">
-      <div class="eyebrow">AI × HR × Training</div>
-      <h1>讓 AI 處理重複，<br>讓人做<em>只有人能做的事</em>。</h1>
-      <p class="lead">我是霄凌（Lawliet Huang），一位懂 AI 的 HR。結合人資實務與 AI 工作流設計，協助企業把 AI 真正用進日常工作，也在社群上分享職場上沒人說破的事。</p>
-      <div class="roles" style="margin-top:26px">
-        <span class="chip">AI 效能架構師</span><span class="chip">HR 策略顧問</span><span class="chip">企業內訓講師</span><span class="chip">AICN 共同創辦人</span>
-      </div>
-      <div class="ctas">
-        <a href="#contact" class="btn btn-dark">邀請授課／顧問諮詢
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a href="#social" class="btn btn-line">看我的社群</a>
-      </div>
-    </div>
-    <div class="portrait rv">
-      <div class="frame"><img id="aboutPhoto" alt="霄凌 Lawliet Huang" /></div>
-      <div class="float f1"><b>4,000+</b>Threads 追蹤</div>
-      <div class="float f2"><b>中級</b>經濟部 AI 應用規劃師</div>
-    </div>
-  </div>
-</header>
+<section class="stories spread" id="stories" style="margin-top:clamp(76px,9vw,150px)"><div class="shell">
+  <div class="top"><h2><span class="num">282</span> 篇貼文，<br>被看了 <span class="num">1,486</span> 萬次</h2>
+  <p>考績、離職、加薪、面試。寫的是主管和員工心裡都有，但沒有人說出口的那一句。</p></div>
+  <ol class="list" id="list">
+    <li><a href="https://www.threads.com/@lawliet_huang/post/Da0DS3fiQlK" target="_blank" rel="noopener"><span class="num">138.6 萬<small>次瀏覽</small></span><q>我帶過最穩的一個員工，是自己遞辭呈的。</q></a></li>
+    <li><a href="https://www.threads.com/@lawliet_huang/post/DaiGc28iaA8" target="_blank" rel="noopener"><span class="num">137.2 萬<small>次瀏覽</small></span><q>我剛升主管的時候，把一個很強的下屬逼走了。</q></a></li>
+    <li><a href="https://www.threads.com/@lawliet_huang/post/DcOV6ZLkpuz" target="_blank" rel="noopener"><span class="num">55.4 萬<small>次瀏覽</small></span><q>我一通電話，差一點把一個已經確定要發的 offer 喊停。</q></a></li>
+    <li><a href="https://www.threads.com/@lawliet_huang/post/DZ7UW9qkk6A" target="_blank" rel="noopener"><span class="num">43.4 萬<small>次瀏覽</small></span><q>公司裡那個從不請假的人，有天，再也沒來。</q></a></li>
+    <li><a href="https://www.threads.com/@lawliet_huang/post/Da-dobBiQAq" target="_blank" rel="noopener"><span class="num">43.2 萬<small>次瀏覽</small></span><q>我看過最狠的一次裁員，公司沒有開除任何人。</q></a></li>
+  </ol>
+  <div class="act" style="align-items:center;margin-top:34px"><a class="btn" style="background:#F6EFE1;color:var(--ink);border-color:#F6EFE1" href="https://www.threads.com/@lawliet_huang" target="_blank" rel="noopener">到 Threads 追蹤我</a><span class="note">4,100 多人追蹤。瀏覽數統計自 2026 年 4 月 25 日到 12 月 28 日。</span></div>
+</div></section>
 
-<section class="stats" aria-label="影響力">
-  <div class="wrap rv">
-    <div class="stat-row">
-      <div class="stat"><div class="num">4,000<small>+</small></div><div class="lab">Threads 追蹤者</div></div>
-      <div class="stat"><div class="num">900<small>+</small></div><div class="lab">Instagram 追蹤者</div></div>
-      <div class="stat"><div class="num">117<small>萬</small></div><div class="lab">Threads 單篇最高瀏覽</div></div>
-      <div class="stat"><div class="num">6.3<small>萬</small></div><div class="lab">IG Reels 單支最高觀看</div></div>
-    </div>
-    <div class="stat-note">數據截至 2026 年 11 月</div>
+<section class="spread" id="films"><div class="shell">
+  <h2>同一件事，拍成一分鐘</h2>
+  <ul class="films" tabindex="0" aria-label="影片作品">
+    <li><a href="https://www.instagram.com/reel/DfrmJddPGI2/" target="_blank" rel="noopener"><img src="img/reel-1.webp" width="610" height="1084" loading="lazy" alt="3D 微縮辦公室，標題是：公司最穩的那個人，遞了辭呈"><b>最穩的那個人，往往最先走</b><span class="note">16.9 萬次觀看</span></a></li>
+    <li><a href="https://www.instagram.com/reel/DeZR7E4vggw/" target="_blank" rel="noopener"><img src="img/reel-2.webp" width="610" height="1084" loading="lazy" alt="黑底紅線條人物，標題是：一個人離職，公司開了三個職缺"><b>她離職後，公司開了三個職缺</b><span class="note">10.4 萬次觀看</span></a></li>
+    <li><a href="https://www.instagram.com/reel/Dgr_sZHPrrs/" target="_blank" rel="noopener"><img src="img/reel-3.webp" width="610" height="1084" loading="lazy" alt="漫畫風角色講解，標題是：明年 1 月 1 日起，6 件事變了"><b>2027 年起，6 件勞動新制</b><span class="note">9 萬次觀看</span></a></li>
+    <li><a href="https://www.instagram.com/reel/Dhc9bDbuv54/" target="_blank" rel="noopener"><img src="img/reel-4.webp" width="610" height="1084" loading="lazy" alt="一份履歷被逐行畫線，標題是：把履歷貼給 AI，滿分 100 打幾分"><b>履歷改寫前 62 分，改寫後 92 分</b><span class="note">AI 實際打分，履歷為虛構示範</span></a></li>
+  </ul>
+  <div class="act" style="margin-top:34px"><a class="btn line" href="https://www.instagram.com/lawliet_huang/" target="_blank" rel="noopener">到 Instagram 看全部</a></div>
+</div></section>
+
+<section class="work spread" id="work"><div class="shell">
+  <h2>把 AI 和制度，<br>變成明天就能用的做法</h2>
+  <div class="train" id="training">
+    <div class="pics"><img src="img/class-1.webp" width="960" height="940" loading="lazy" alt="霄凌站在投影幕前，對滿座的學員講 AI 工具"><img src="img/class-2.webp" width="960" height="1000" loading="lazy" alt="霄凌坐在講台邊和學員對話"></div>
+    <div><h3>企業內訓與講座</h3>
+      <p>少講概念，多帶實作。依你的產業和職務準備內容，讓學員當天就做出自己的成果：筆記、簡報、報告、季刊，或主管和 HR 每天在處理的事。</p>
+      <ul class="dates">
+        <li><span class="num">2027</span><div><b>適性就業輔導促進就業計畫，特聘講師</b><span>勞動部勞動力發展署 高屏澎東分署</span></div></li>
+        <li><span class="num">2026</span><div><b>辦公室 AI 助理實務</b><span>盛餘股份有限公司</span></div></li>
+        <li><span class="num">2026</span><div><b>AI 季刊撰寫助手</b><span>企業內訓課程</span></div></li>
+        <li><span class="num">2025</span><div><b>讓 AI 搞定一切：智慧筆記與炫影簡報</b><span>高雄醫學大學附設中和紀念醫院</span></div></li>
+      </ul>
+      <a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E4%BC%81%E6%A5%AD%E5%85%A7%E8%A8%93%E9%82%80%E7%B4%84">寫信邀請授課</a></div>
   </div>
+  <div class="two">
+    <div id="ai"><h3>AI 導入顧問</h3><p>先看你們每天在做什麼，再決定哪一件事最值得交給 AI。</p>
+      <ul><li>盤點工作流程，找出重複的部分</li><li>挑選工具，陪團隊用起來</li><li>把固定流程做成自動化</li></ul>
+      <a class="btn line" href="mailto:ianhuang.tw@gmail.com?subject=AI%20%E5%B0%8E%E5%85%A5%E8%AB%AE%E8%A9%A2">寫信談 AI 導入</a></div>
+    <div id="hr"><h3>HR 顧問</h3><p>用人資實務和數據，把招募、制度、員工關係理順。</p>
+      <ul><li>改善招募流程</li><li>設計制度，處理員工關係</li><li>把 AI 用進 HR 的日常</li></ul>
+      <a class="btn line" href="mailto:ianhuang.tw@gmail.com?subject=HR%20%E9%A1%A7%E5%95%8F%E8%AB%AE%E8%A9%A2">寫信談 HR 顧問</a></div>
+  </div>
+</div></section>
+
+<section class="spread" id="certs"><div class="shell cert">
+  <h2>懂工具，<br>也懂組織和人</h2>
+  <dl>
+    <div><dt>AI</dt><dd>經濟部 AI 應用規劃師（中級）</dd><dd>Microsoft Azure AI Fundamentals（AI-900）</dd></div>
+    <div><dt>人力資源</dt><dd>CPEA 策略性人力資源管理師</dd><dd>AI 大數據人力資源管理師</dd><dd>員工關係管理師</dd></div>
+    <div><dt>數據與行銷</dt><dd>Google Digital Garage、網路行銷、電子商務分析師</dd><dd>Google Workspace for Education Fundamentals</dd></div>
+  </dl>
+</div></section>
+
+<section class="own" id="own">
+  <div class="aicn"><img src="img/aicn.webp" width="300" height="407" loading="lazy" alt="AICN 標誌"><h2>AICN</h2><p>我共同創辦的 AI 職涯夥伴。用 AI 練面試、改履歷、看懂自己離想要的工作還差什麼，也能查勞動法規。</p><a class="btn" href="https://aicncareer.com/" target="_blank" rel="noopener">認識 AICN</a></div>
+  <div class="studio"><h2>IMAGE STUDIO</h2><p>我的音樂工作室。寫詞、編曲、混音，把講不清楚的情緒，做成聽得見的東西。</p><a class="btn" href="https://youtube.com/@imagestudio9570" target="_blank" rel="noopener">聽我的作品</a></div>
 </section>
 
-<section id="about">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">About</div>
-      <h2 class="title">四種身分，同一個問題：<br>怎麼讓系統和人一起變得更好？</h2>
-    </div>
-    <div class="roles-grid">
-      <div class="role rv"><div class="idx">01</div><h3>AI 效能架構師</h3><div class="sub">經濟部 AI 應用規劃師（中級）</div><p>設計工作流自動化，讓 AI 接手重複作業，團隊把時間留給判斷與溝通。</p></div>
-      <div class="role rv"><div class="idx">02</div><h3>HR 策略顧問</h3><div class="sub">招募 × 組織 × 員工關係</div><p>從招募流程到制度設計，用實務經驗和數據，讓人才管理從成本變成優勢。</p></div>
-      <div class="role rv"><div class="idx">03</div><h3>企業內訓講師</h3><div class="sub">醫療院所・企業・政府計畫</div><p>把 AI 工具講成明天就能用的做法，以真實案例帶學員動手完成。</p></div>
-      <div class="role rv"><div class="idx">04</div><h3>AICN × IMAGE STUDIO</h3><div class="sub">共同創辦人・音樂創作</div><p>AICN 連結企業與人才；IMAGE STUDIO 是我的音樂與多媒體創作工作室。</p></div>
-    </div>
-  </div>
-</section>
+<section class="end spread" id="contact" style="padding-bottom:0"><div class="shell">
+  <div class="talk"><div><h2>想合作，<br>先說說你的狀況</h2><p style="margin-top:16px">授課、顧問、品牌合作都可以。寫下你的公司、想解決的事和大概時間，通常 24 小時內回覆。</p></div>
+  <div class="act"><a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E5%90%88%E4%BD%9C%E9%82%80%E7%B4%84">寫信到 ianhuang.tw@gmail.com</a><button class="btn line" id="copy" type="button">複製信箱</button></div></div>
+  <svg class="end-d" viewBox="40 0 1360 300" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-d"><path d="M181.1 294.9Q151.6 294.9 126 290.6Q100.5 286.3 81.2 276Q61.9 265.6 51 247.1Q40 228.5 40 200.5Q40 199.7 40 198.2Q40 196.8 40.4 195.2H123Q122.6 196.8 122.6 198.2Q122.6 199.7 122.6 200.9Q122.6 213.1 128.9 219.6Q135.2 226.1 146.7 228.3Q158.1 230.6 172.8 230.6Q178.6 230.6 184.9 230.4Q191.3 230.2 197.3 229.2Q203.2 228.1 208.1 226.1Q212.9 224.1 215.8 220.6Q218.7 217.2 218.7 211.9Q218.7 204.4 211.4 200.1Q204.1 195.9 191.6 193.2Q179.1 190.5 163.7 188.1Q148.2 185.7 131.6 182.2Q114.9 178.7 99.5 172.7Q84 166.7 71.5 156.8Q59 146.9 51.7 131.6Q44.4 116.4 44.4 94.7Q44.4 70.2 54.8 53.1Q65.3 36 83.2 25.5Q101.2 14.9 124.4 10Q147.5 5.1 172.8 5.1Q198.6 5.1 221.3 10Q244 14.8 261.4 25.2Q278.9 35.5 288.8 51.9Q298.8 68.3 299 91.4V96.3H217.1V94.7Q217.1 86.9 213 80.5Q208.9 74.1 199.9 70.1Q190.8 66.2 176.1 66.2Q161.5 66.2 151.7 68.6Q141.9 71 137.2 75.3Q132.4 79.6 132.4 84.5Q132.4 92 139.7 96.4Q147 100.8 159.5 103.5Q172 106.2 187.4 108.6Q202.9 111 219.5 114.2Q236.2 117.5 251.6 123Q267.1 128.6 279.6 138.1Q292.1 147.6 299.4 162Q306.7 176.3 306.7 197.2Q306.7 231.8 290.3 253.4Q273.9 274.9 245.5 284.9Q217.1 294.9 181.1 294.9ZM315.6 290 423.6 10H520.3L628.4 290H536.8L523.8 251.9H416.5L403.7 290ZM439.2 185.3H501.3L486.3 139.2Q485 135.2 483.2 129.1Q481.4 123 479.4 115.7Q477.3 108.4 475.4 101.3Q473.5 94.1 471.8 88.4H469.1Q467.3 95.5 464.6 104.6Q461.9 113.7 459.3 122.9Q456.6 132.1 454.3 139.2ZM750.6 290V180.4L636.9 10H736.5L794.2 103.9H796.2L853.9 10H949.1L836.3 180.4V290ZM1028.3 290V10H1114V290ZM1218.7 290V84.6H1123V10H1400V84.6H1304.4V290Z"/></clipPath></defs><g clip-path="url(#c-end-d)"><image class="sky" href="img/planes.webp" x="0" y="-268" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="end-m" viewBox="14 0 362 170" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-m"><path d="M50.8 165.4Q31.3 165.4 22.6 154.7Q14 143.9 14 120.4V104.9H42.2V124.7Q42.2 130.2 43.7 133.3Q45.2 136.3 48.9 136.3Q52.8 136.3 54.3 133.8Q55.8 131.3 55.8 125.6Q55.8 118.3 54.5 113.4Q53.2 108.5 50 104.1Q46.8 99.6 41.2 93.7L28.3 80.2Q14 65.2 14 45.9Q14 25.8 22.5 15.2Q30.9 4.6 47 4.6Q66.6 4.6 74.8 16.1Q83.1 27.7 83.1 51.3H54V40.5Q54 37.2 52.4 35.4Q50.7 33.7 47.9 33.7Q44.5 33.7 42.9 35.8Q41.3 37.9 41.3 41.2Q41.3 44.5 42.9 48.4Q44.6 52.2 49.3 57.3L65.8 74.8Q70.7 80 74.9 85.8Q79 91.6 81.5 99.2Q84 106.9 84 117.9Q84 140.2 76.6 152.8Q69.2 165.4 50.8 165.4ZM89.7 164 103.5 6H151.9L165.4 164H138.4L136.4 138.5H119.2L117.4 164ZM121.3 113.3H134.2L128 32.9H126.7ZM193.9 164V112L171.1 6H199.4L207.4 59.5L215.3 6H243.5L220.8 112V164ZM280.3 164V6H307.9V164ZM330.5 164V36.3H313.6V6H376V36.3H359.1V164Z"/></clipPath></defs><g clip-path="url(#c-end-m)"><image class="sky" href="img/planes.webp" x="-26" y="-43" width="442" height="247" preserveAspectRatio="xMidYMid slice"/></g></svg>
+</div></section>
+</main>
+<footer><div class="shell"><span>© 2026 Lawliet Huang 霄凌</span><a href="https://www.threads.com/@lawliet_huang" target="_blank" rel="noopener">Threads</a><a href="https://www.instagram.com/lawliet_huang/" target="_blank" rel="noopener">Instagram</a><a href="#top">回到最上面</a></div></footer>
 
-<section class="alt" id="teaching">
-  <div class="wrap teach-grid">
-    <div class="rv">
-      <div class="eyebrow">Teaching</div>
-      <h2 class="title">授課經歷</h2>
-      <p class="lead">課程以「讓學員當天就做出成果」為目標：少講概念、多帶實作，從筆記、簡報到報告撰寫，把 AI 變成每個人的辦公室助理。</p>
-      <div class="topics">
-        <span class="chip">AI 辦公室助理</span><span class="chip">智慧筆記</span><span class="chip">AI 簡報製作</span><span class="chip">AI 報告撰寫</span><span class="chip">就業輔導</span><span class="chip">HR × AI</span>
-      </div>
-    </div>
-    <div class="timeline rv">
-      <div class="tl"><div class="yr">2027｜116 年度</div><h4>適性就業輔導促進就業計畫</h4><div class="org">勞動部勞動力發展署 高屏澎東分署</div><span class="tag">特聘講師</span></div>
-      <div class="tl"><div class="yr">2026</div><h4>辦公室 AI 助理實務</h4><div class="org">盛餘股份有限公司</div></div>
-      <div class="tl"><div class="yr">2026</div><h4>AI 季刊撰寫助手</h4><div class="org">企業內訓課程</div></div>
-      <div class="tl"><div class="yr">2025</div><h4>讓 AI 搞定一切──智慧筆記 × 炫影簡報</h4><div class="org">高雄醫學大學附設中和紀念醫院</div></div>
-    </div>
-  </div>
-</section>
-
-<section id="certs">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Credentials</div>
-      <h2 class="title">專業認證</h2>
-      <p class="lead">橫跨 AI 技術、數據營運與人力資源三個領域，讓 AI 導入不只懂工具，也懂組織與人。</p>
-    </div>
-    <div class="cert-grid">
-      <div class="cert rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9zM9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></svg></div>
-        <h3>AI 系統架構與技術橋樑</h3>
-        <ul><li>經濟部 AI 應用規劃師（中級）鑑定</li><li>Microsoft Azure AI Fundamentals（AI-900）</li></ul>
-      </div>
-      <div class="cert rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-        <h3>數據行銷與營運決策</h3>
-        <ul><li>Google Digital Garage／網路行銷／電子商務分析師</li><li>Google Workspace for Education Fundamentals</li></ul>
-      </div>
-      <div class="cert rv">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.3-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.7.8 2.7 2.6 3 5.2"/></svg></div>
-        <h3>高階 HR 專業證照</h3>
-        <ul><li>CPEA 策略性人力資源管理師</li><li>AI 大數據人力資源管理師</li><li>員工關係管理師</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="services">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Services</div>
-      <h2 class="title">我能為你做什麼</h2>
-    </div>
-    <div class="svc-grid">
-      <div class="svc feature rv"><div class="no">01</div><h3>企業內訓／講座</h3><p>依產業與職務客製，讓學員當天帶走能用的 AI 做法。</p>
-        <ul><li>辦公室 AI 助理實務</li><li>智慧筆記與 AI 簡報</li><li>報告、季刊、文件撰寫</li><li>主管與 HR 的 AI 應用</li></ul>
-        <a href="#contact" class="btn">課程邀約</a></div>
-      <div class="svc rv"><div class="no">02</div><h3>企業 AI 導入顧問</h3><p>從工作流盤點到自動化落地，找出最值得先做的地方。</p>
-        <ul><li>工作流程診斷</li><li>AI 工具選型與導入</li><li>自動化流程設計</li></ul>
-        <a href="#contact" class="btn btn-line">預約諮詢</a></div>
-      <div class="svc rv"><div class="no">03</div><h3>HR 策略顧問</h3><p>結合人資實務與 AI，讓招募與人才管理更有效率。</p>
-        <ul><li>招募流程優化</li><li>員工關係與制度設計</li><li>HR × AI 整合</li></ul>
-        <a href="#contact" class="btn btn-line">了解更多</a></div>
-    </div>
-  </div>
-</section>
-
-<section id="social">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Social</div>
-      <h2 class="title">在社群上，<br>我說職場上沒人說破的事</h2>
-      <p class="lead">站在員工這邊的 HR 視角：考績、離職、面試、加薪，那些只有 HR 才先看到的瞬間。</p>
-    </div>
-    <div class="social-grid">
-      <div class="soc th rv">
-        <div class="soc-head"><div class="soc-logo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.7 11.1c-.1 0-.2-.1-.3-.1-.2-3-1.8-4.7-4.6-4.7-1.7 0-3 .7-3.9 2l1.6 1.1c.6-1 1.6-1.2 2.3-1.2 1 0 1.7.3 2.1.9.3.4.5 1 .6 1.7-.8-.1-1.7-.2-2.6-.1-2.6.1-4.3 1.7-4.2 3.8.1 1.1.6 2 1.5 2.6.8.5 1.8.8 2.8.7 1.4-.1 2.5-.6 3.2-1.6.6-.7.9-1.7 1-2.9.7.4 1.2.9 1.4 1.6.5 1.1.5 2.9-1 4.4-1.3 1.3-2.9 1.9-5.3 1.9-2.6 0-4.6-.9-5.9-2.5-1.2-1.5-1.9-3.7-1.9-6.5s.6-5 1.9-6.5C6.6 4.1 8.6 3.3 11.2 3.2c2.6 0 4.6.8 6 2.5.7.8 1.2 1.8 1.5 3l1.9-.5c-.4-1.4-1-2.7-1.9-3.7C17 2.4 14.5 1.4 11.2 1.4 7.9 1.4 5.4 2.4 3.7 4.5 2.2 6.4 1.4 9 1.4 12.2s.8 5.8 2.3 7.7c1.7 2.1 4.2 3.1 7.5 3.1 2.9 0 5-.8 6.7-2.4 2.3-2.3 2.2-5.1 1.4-6.8-.5-1.2-1.5-2.2-2.9-2.8zm-4.9 4.6c-1.1.1-2.2-.4-2.3-1.4 0-.8.6-1.6 2.3-1.7h.6c.6 0 1.1.1 1.6.2-.2 2.3-1.3 2.8-2.2 2.9z"/></svg></div>
-          <div><b>Threads</b><span>@lawliet_huang</span></div></div>
-        <div class="big">4,000+<small>追蹤者</small></div>
-        <p>每晚 21:00，一篇「HR 才知道」的職場真相。用 HR 的第一手視角，拆解考績、離職、面試背後真正發生的事。</p>
-        <div class="pts"><span class="chip">每日更新</span><span class="chip">單篇最高 117 萬瀏覽</span></div>
-        <a href="https://www.threads.com/@lawliet_huang" target="_blank" rel="noopener" class="btn btn-dark">追蹤 Threads</a>
-      </div>
-      <div class="soc ig rv">
-        <div class="soc-head"><div class="soc-logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></div>
-          <div><b>Instagram</b><span>@lawliet_huang</span></div></div>
-        <div class="big">900+<small>追蹤者</small></div>
-        <p>職場動畫短片：〈阿洛的職場日常〉連續劇，跟著 HR 阿洛看年終、考績、離職的辦公室日常；〈如果……〉系列用 3D 微縮場景，模擬一件小事放著不管，半年後公司會怎樣。</p>
-        <div class="pts"><span class="chip">阿洛的職場日常</span><span class="chip">如果……系列</span></div>
-        <a href="https://www.instagram.com/lawliet_huang/" target="_blank" rel="noopener" class="btn btn-dark">追蹤 Instagram</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="brands">
-  <div class="wrap">
-    <div class="rv">
-      <div class="eyebrow">Ventures</div>
-      <h2 class="title">除了 HR 與 AI，<br>我也在做這兩件事</h2>
-    </div>
-    <div class="brand-grid">
-      <div class="brand rv">
-        <img class="brand-logo" src="aicn-logo-web.png" alt="AICN 標誌" width="300" height="407" />
-        <div class="brand-body">
-          <div class="brand-tag">共同創辦人</div>
-          <h3>AICN｜AI Career Neighbor</h3>
-          <p>「你的 AI 職涯夥伴」。整合 AI 模擬面試、AI 履歷健檢、職能落差分析與勞動法規查詢，讓求職者練習更有底氣、遇到職場問題也有依據。</p>
-          <div class="pts"><span class="chip">AI 模擬面試</span><span class="chip">履歷健檢</span><span class="chip">勞動法規查詢</span></div>
-          <a href="https://aicncareer.com/" target="_blank" rel="noopener" class="btn btn-dark">認識 AICN</a>
-        </div>
-      </div>
-      <div class="brand rv">
-        <div class="brand-logo note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></div>
-        <div class="brand-body">
-          <div class="brand-tag">創辦人・音樂創作</div>
-          <h3>IMAGE STUDIO</h3>
-          <p>我的音樂與多媒體創作工作室，專注音樂創作、聲音美學與情感表達。從寫詞、編曲到混音，把邏輯與情緒做成能被聽見的作品。</p>
-          <div class="pts"><span class="chip">音樂創作</span><span class="chip">聲音美學</span><span class="chip">翻唱與原創</span></div>
-          <a href="https://youtube.com/@imagestudio9570" target="_blank" rel="noopener" class="btn btn-dark">聽聽我的作品</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="gallery" style="padding:90px 0">
-  <div class="wrap">
-    <div class="rv"><div class="eyebrow">Moments</div><h2 class="title" style="margin-bottom:0">講台上與鏡頭外</h2></div>
-    <div class="gal rv" id="galleryGrid"></div>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="wrap">
-    <div class="cta-box rv">
-      <div>
-        <div class="eyebrow" style="color:var(--gold2)">Contact</div>
-        <h2>想邀請授課、顧問合作，<br>或只是想聊聊？</h2>
-        <p>企業內訓、講座、AI 導入顧問、HR 策略與合作提案，歡迎直接來信，通常 24 小時內回覆。</p>
-      </div>
-      <div class="cta-actions">
-        <a href="mailto:ianhuang.tw@gmail.com" class="btn btn-gold">寫信給我 ianhuang.tw@gmail.com</a>
-        <a href="https://www.threads.com/@lawliet_huang" target="_blank" rel="noopener" class="btn btn-ghost">Threads 私訊</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap"><span>© 2026 Lawliet Huang｜霄凌.Lawliet</span><span>AI 效能架構師・HR 顧問・企業內訓講師</span></div>
-</footer>
-
-<script src="photos-data.js"></script>
 <script>
 (function(){
-  var nav=document.getElementById('nav');
-  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>10)},{passive:true});
-  var els=document.querySelectorAll('.rv');
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
-    els.forEach(function(el){io.observe(el)});
-  } else { els.forEach(function(el){el.classList.add('on')}); }
-  setTimeout(function(){els.forEach(function(el){el.classList.add('on')})},2500);
-  if(typeof PHOTOS==='undefined') return;
-  var p=document.getElementById('aboutPhoto'); if(p&&PHOTOS.portrait) p.src=PHOTOS.portrait;
-  var grid=document.getElementById('galleryGrid'); if(!grid) return;
-  [['talk1','講師'],['talk2','內訓'],['talk3','演講'],['stage2','演出'],['bw_stage','舞台'],['green','日常']].forEach(function(it){
-    if(!PHOTOS[it[0]]) return;
-    var d=document.createElement('div'); d.className='gallery-item';
-    d.innerHTML='<img src="'+PHOTOS[it[0]]+'" alt="'+it[1]+'" loading="lazy"><div class="gallery-caption">'+it[1]+'</div>';
-    grid.appendChild(d);
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // 滑鼠移動時，字裡的天空和人物往不同方向輕輕移動
+  var hero=document.querySelector('.hero');
+  if(!calm&&matchMedia('(hover:hover)').matches) hero.addEventListener('pointermove',function(e){
+    var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    hero.querySelectorAll('.sky').forEach(function(i){i.style.transform='translate('+(-x*34)+'px,'+(-y*16)+'px)'});
+    hero.querySelectorAll('.man').forEach(function(i){i.style.transform='translate('+(x*12)+'px,0)'});
   });
+  // 紙飛機停在正在看的那一篇
+  var list=document.getElementById('list'),NS='http://www.w3.org/2000/svg',p=document.createElementNS(NS,'svg');
+  p.setAttribute('viewBox','0 0 38 30');p.setAttribute('class','plane');p.setAttribute('aria-hidden','true');
+  p.innerHTML='<path fill="#FF6A45" d="M0 9 38 0 14 18z"/><path fill="#CF3318" d="M14 18 38 0 20 30z"/><path fill="#8E1F0D" d="M14 18l3 9 3-6z"/>';
+  list.appendChild(p);
+  function fly(a){var r=a.getBoundingClientRect(),l=list.getBoundingClientRect();p.style.transform='translateY('+(r.top-l.top+r.height/2-p.getBoundingClientRect().height/2)+'px)'}
+  var rows=list.querySelectorAll('a'),cur=rows[0];
+  rows.forEach(function(a){['pointerenter','focus'].forEach(function(ev){a.addEventListener(ev,function(){cur=a;fly(a)})})});
+  fly(cur);addEventListener('resize',function(){fly(cur)});if(document.fonts)document.fonts.ready.then(function(){fly(cur)});
+  // 複製信箱
+  var b=document.getElementById('copy');
+  b.addEventListener('click',function(){
+    var done=function(t){b.textContent=t;setTimeout(function(){b.textContent='複製信箱'},2200)};
+    if(navigator.clipboard) navigator.clipboard.writeText('ianhuang.tw@gmail.com').then(function(){done('已複製信箱')},function(){done('請手動複製')}); else done('請手動複製');
+  });
+  // 手機選單點了就收起來
+  var m=document.querySelector('.more');m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false});
+  document.addEventListener('click',function(e){if(!m.contains(e.target))m.open=false});
+  // 選單標出目前位置
+  var links={};document.querySelectorAll('.bar nav a').forEach(function(a){links[a.hash.slice(1)]=a});
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var a=links[e.target.id];if(a){if(e.isIntersecting)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')}})},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(links).forEach(function(k){var s=document.getElementById(k);if(s)io.observe(s)})}
 })();
 </script>
 </body>
