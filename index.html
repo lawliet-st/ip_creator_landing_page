@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>霄凌 Lawliet｜企業內訓、AI 導入、HR 顧問</title>
-<meta name="description" content="霄凌 Lawliet Huang。懂 AI 的 HR，做企業內訓、AI 導入與 HR 顧問，也在 Threads 與 Instagram 寫職場上沒人說破的事。">
+<title>霄凌 Lawliet｜AI 應用架構師、企業內訓、組織顧問</title>
+<meta name="description" content="霄凌 Lawliet Huang，AI 應用架構師，也是夢想家。把還停在腦中的想法，用 AI 做成真的能用的流程、課程和產品。">
 <link rel="canonical" href="https://ip-creator-landing-page.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="霄凌 Lawliet｜讓 AI 處理重複，讓人做只有人能做的事">
-<meta property="og:description" content="企業內訓、AI 導入、HR 顧問，還有職場上沒人說破的事。">
+<meta property="og:description" content="AI 應用架構師，也是夢想家。把想法用 AI 做成真的能用的東西。">
 <meta property="og:url" content="https://ip-creator-landing-page.vercel.app/">
 <meta property="og:image" content="https://ip-creator-landing-page.vercel.app/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -86,50 +86,95 @@ h2{font-size:clamp(32px,4.6vw,66px);line-height:1.18}
 .films b{display:block;font-size:19px;line-height:1.5;margin-top:14px}
 .films a:hover b{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px;text-decoration-thickness:2px}
 
-/* 合作 */
-.work{background:var(--sheet)}
-.train{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(28px,5vw,90px);margin-top:clamp(36px,4.5vw,68px);align-items:start}
-.pics{display:grid;grid-template-columns:1.35fr 1fr;gap:12px;align-items:end}
-.pics img{width:100%;object-fit:cover}.pics img:first-child{aspect-ratio:4/5}.pics img:last-child{aspect-ratio:3/4}
-h3{font-size:clamp(25px,2.5vw,38px)}
-.train h3+p,.two h3+p{margin-top:12px}
-.dates{list-style:none;padding:0;margin:28px 0 30px}
-.dates li{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:14px 0;border-top:1px solid var(--rule)}
-.dates b{display:block;line-height:1.5}
-.dates span{color:var(--soft);font-size:16px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,90px);margin-top:clamp(56px,6vw,96px);border-top:3px solid var(--ink);padding-top:34px}
-.two ul{padding-left:1.2em;margin:16px 0 24px}
-.two li::marker{color:var(--red)}
-
-/* 證照 */
-.cert{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,5vw,90px)}
-.cert dl{display:grid;gap:26px}
-.cert dt{font-weight:900;font-size:20px}
-.cert dd{margin:2px 0 0;color:var(--soft)}
-
-/* 品牌 */
-.own{display:grid;grid-template-columns:1fr 1fr}
-.own>div{padding:clamp(40px,5.5vw,96px) var(--pad);min-height:clamp(440px,44vw,680px);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
-.aicn{background:var(--dusk)}
-.aicn img{width:112px;margin-bottom:auto}
-.studio{color:#fff;background:linear-gradient(180deg,#0f0a2c22 30%,#0f0a2ce8),url(img/stage.webp) 48% 20%/cover}
-.own h2{font-size:clamp(30px,3.6vw,54px)}
-.own p{margin:12px 0 24px;max-width:32em}
-.studio .btn{background:#fff;color:var(--ink);border-color:#fff}.studio .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
-
+/* 下半部：青綠色的世界 */
+.me .role{font-weight:900;font-size:clamp(22px,2vw,31px);line-height:1.4;color:var(--red);margin-bottom:12px}.me p+p{margin-top:10px}
+h3{font-size:clamp(28px,3vw,46px)}
+.deep{--cream:#F6EFE1;background:var(--teal);color:var(--cream)}
+.deep .btn{background:var(--cream);color:var(--ink);border-color:var(--cream)}.deep .btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+.deep .btn.line{background:none;color:var(--cream)}.deep .btn.line:hover{background:var(--cream);border-color:var(--cream);color:var(--ink)}
+.deep :focus-visible{outline-color:#FFB98A}
+.fine{font-size:14px;margin-top:14px;opacity:.86}
+.deep .top{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,90px);align-items:end}
+/* 摺紙 */
+.fly{height:420vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.skyup{position:absolute;inset:0;opacity:0;background:linear-gradient(90deg,#0C4A53f2 0,#0C4A53b8 34%,#0C4A5300 66%),url(img/planes.webp) 60% 50%/cover}
+#sheet{position:absolute;right:0;top:0;width:66%;height:100%}
+.copy{position:relative;height:100%;display:flex;flex-direction:column;justify-content:space-between;padding-block:clamp(96px,14vh,150px) clamp(40px,9vh,96px);pointer-events:none}
+.steps{list-style:none;padding:0;display:grid;max-width:min(470px,40vw)}
+.steps li{grid-area:1/1;opacity:0;transform:translateY(26px);transition:opacity .35s,transform .45s cubic-bezier(.2,.8,.2,1)}
+.steps li.on{opacity:1;transform:none}
+.steps b{display:block;font-weight:900;font-size:clamp(30px,3.6vw,54px);line-height:1.25;color:#FFB98A}
+.steps span{display:block;margin-top:10px;font-size:18px}
+/* 三張疊起來的紙 */
+.card{position:sticky;top:62px;min-height:calc(100vh - 62px);min-height:calc(100svh - 62px);display:flex;align-items:center;clip-path:polygon(0 0,calc(100% - var(--ear)) 0,100% var(--ear),100% 100%,0 100%);--ear:clamp(48px,6.4vw,92px)}
+.card::after{content:"";position:absolute;right:0;top:0;width:var(--ear);height:var(--ear);background:var(--fold);clip-path:polygon(0 0,100% 100%,0 100%)}
+.card .in{width:100%;padding-block:calc(var(--ear) + 10px) clamp(44px,7vh,84px)}.teach .cols{grid-template-columns:1fr .86fr 1.2fr;gap:clamp(24px,3.4vw,60px)}.teach .cols img{width:100%;aspect-ratio:1/1.02;object-fit:cover}
+.card svg{width:100%;height:auto}
+.teach{background:#083840;--fold:#1B7180}.make{background:var(--red);color:#fff;--fold:#8E1F0D}.people{background:var(--dusk);color:var(--ink);--fold:#B9743A}
+.deep .make .btn:hover{background:var(--ink);border-color:var(--ink)}
+.people .btn{background:var(--ink)!important;border-color:var(--ink)!important;color:var(--cream)!important}.people .btn:hover{background:var(--teal)!important}
+.cols{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,90px);margin-top:clamp(26px,4.4vh,54px);align-items:start}
+.cols p{margin:12px 0 24px;max-width:31em}
+.dates{list-style:none;padding:0}
+.dates li{display:grid;grid-template-columns:78px 1fr;gap:16px;padding:11px 0;border-top:1px solid #F6EFE140}
+.dates b{display:block;line-height:1.5}.dates span{font-size:15.5px;color:#C5D8D6}.dates .num{color:#FFB98A;font-size:18px}
+.big{list-style:none;padding:0}.big li{font-weight:700;font-size:clamp(19px,1.85vw,27px);line-height:1.5;padding:14px 0;border-top:2px solid currentColor}
+/* 產品 */
+.made{padding-top:clamp(90px,11vw,170px);position:relative;background:var(--teal)}
+.doors{display:flex;height:min(780px,86vh);margin-top:clamp(36px,4.5vw,68px)}
+.door{position:relative;flex:1 1 0;overflow:hidden;transition:flex-grow .75s cubic-bezier(.2,.8,.2,1);cursor:pointer;color:#fff;min-width:0}
+.door.on{flex-grow:2.7;cursor:auto}
+.door .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.door.on .bg{transform:scale(1.04)}
+.mori .bg{object-position:46% 50%}.quant .bg{object-position:70% 50%}.door.aicn .bg{object-position:50% 20%}
+.door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#06262c00 30%,#06262cf0 88%)}
+.door .txt{position:absolute;z-index:1;left:0;bottom:0;padding:clamp(20px,2.8vw,48px);width:100%}.door:not(.on) h3{font-size:clamp(24px,2.1vw,34px)}
+.door.on .txt{width:min(100%,680px)}
+.door h3{font-size:clamp(28px,3vw,50px);line-height:1.1;white-space:nowrap}.door h3 small{display:block;font:700 16px/1.6 var(--sans);margin-top:4px}
+.door .one{font-weight:700;font-size:19px;line-height:1.55;margin-top:10px;max-width:14em}.door.on .one{max-width:none}
+.rest{display:none}.door.on .rest{display:block;animation:up .6s .18s both cubic-bezier(.2,.8,.2,1)}.rest>p:first-child{margin:8px 0 20px}
+@keyframes up{from{opacity:0;transform:translateY(22px)}}
+/* 郵票牆 */
+.certs{padding-block:clamp(90px,11vw,170px);background:var(--teal);overflow:hidden}
+.wall{list-style:none;padding:0;margin-top:clamp(44px,5vw,76px);display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(18px,2.6vw,42px) clamp(12px,1.7vw,28px)}
+.s{--h:9px;position:relative;aspect-ratio:1/1.16;padding:13% 12% 11%;display:flex;flex-direction:column;background:var(--bg);color:var(--fg);touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;transform:translate(var(--x,0),var(--y,0)) rotate(var(--r,0deg)) scale(var(--k,1));
+ -webkit-mask:radial-gradient(circle at center,#0000 calc(var(--h)*.62),#000 calc(var(--h)*.66)) calc(var(--h)*-1.1) calc(var(--h)*-1.1)/calc(var(--h)*2.2) calc(var(--h)*2.2),linear-gradient(#000 0 0) center/calc(100% - var(--h)*1.5) calc(100% - var(--h)*1.5) no-repeat;
+ mask:radial-gradient(circle at center,#0000 calc(var(--h)*.62),#000 calc(var(--h)*.66)) calc(var(--h)*-1.1) calc(var(--h)*-1.1)/calc(var(--h)*2.2) calc(var(--h)*2.2),linear-gradient(#000 0 0) center/calc(100% - var(--h)*1.5) calc(100% - var(--h)*1.5) no-repeat;transition:transform .5s cubic-bezier(.2,1.3,.4,1)}
+.s.drag{cursor:grabbing;transition:none;z-index:4}
+.s:nth-child(5n+1){--r:-4deg}.s:nth-child(5n+2){--r:2.4deg}.s:nth-child(5n+3){--r:-1.6deg}.s:nth-child(5n+4){--r:4.2deg}.s:nth-child(5n){--r:-2.8deg}
+.s:nth-child(even){top:18px}
+.s i{font:900 clamp(40px,5.2vw,84px)/1 var(--sans);margin-bottom:auto;letter-spacing:-.03em;white-space:nowrap}
+.s b{font-size:clamp(15px,1.28vw,20px);line-height:1.4}.s span{font-size:14px;margin-top:4px}
+.s.r{--bg:var(--red);--fg:#fff}.s.c{--bg:#F6EFE1;--fg:var(--ink)}.s.t{--bg:#177384;--fg:#fff}.s.d{--bg:var(--dusk);--fg:var(--ink)}.s.c i{color:var(--red)}.s.d i{color:var(--teal)}
+/* 音樂 */
+.studio{position:relative;min-height:min(820px,100vh);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#0f0a2c}
+.studio img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.studio::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0C4A53 0,#0C4A5300 22%,#0f0a2c00 40%,#0f0a2cf0 100%)}
+.studio canvas{position:absolute;z-index:1;left:0;bottom:0;width:100%;height:clamp(90px,17vh,150px);mix-blend-mode:screen}
+.studio .shell{position:relative;z-index:2;width:100%;display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(20px,4vw,70px);align-items:end;padding-block:0 clamp(116px,20vh,184px)}
+.studio h2{font-size:clamp(44px,8.2vw,136px);line-height:.94;font-stretch:112%}
+.studio p{margin-bottom:20px}
 /* 結尾 */
-.end .talk{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(24px,5vw,90px);align-items:end}
-.end .act{margin-top:0}
-.end svg{width:100%;height:auto;margin-top:clamp(48px,6vw,90px)}
+.end{padding-top:clamp(90px,11vw,170px);background:var(--teal)}
+.end .talk{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,70px);align-items:center}
+#letter{width:100%;height:clamp(420px,46vw,680px)}
+#send{margin-top:26px}#send label{font-weight:700;display:block;margin-bottom:8px}
+#send textarea{width:100%;background:#083840;color:var(--cream);border:2px solid #8FB5B5;font:500 18px/1.6 var(--sans);padding:12px 16px;resize:none;border-radius:0}
+#send textarea::placeholder{color:#A9C6C4}#send .act{margin-top:16px}
+.end{padding-bottom:clamp(60px,7vw,110px)}.outro{padding-top:clamp(56px,6vw,100px)}.outro svg{width:100%;height:auto}
 footer{padding:22px 0 34px;font-size:15px;color:var(--soft)}
 footer .shell{display:flex;flex-wrap:wrap;gap:8px 26px}
 footer span{margin-right:auto}
 
 @media(max-width:900px){
  .bar nav{display:none}.more{display:block}.bar .shell{gap:18px}
- .say,.stories .top,.train,.two,.cert,.own,.end .talk{grid-template-columns:1fr;align-items:start}
+ .say,.stories .top,.deep .top,.cols,.teach .cols,.end .talk,.studio .shell{grid-template-columns:1fr;align-items:start}
+ .fly{height:360vh}#sheet{width:100%;height:58%;top:18%}.copy{padding-block:84px 34px}.steps{max-width:none}.skyup{background:linear-gradient(180deg,#0C4A53e6 0,#0C4A5300 40%,#0C4A5300 58%,#0C4A53f2 82%),url(img/planes.webp) 62% 50%/cover}
+ .doors{flex-direction:column;height:auto}.door{flex:none!important;height:auto;min-height:560px;display:flex;align-items:flex-end;cursor:auto}.door .txt,.door.on .txt{position:relative;width:100%}.door .rest{display:block}.door .one{max-width:none}.door:not(.on) h3{font-size:clamp(28px,3vw,50px)}.door::after{background:linear-gradient(180deg,#06262c00 18%,#06262ce6 56%,#06262cf5 90%)}.door .bg{height:78%}.door{background:#06262c}
+ .wall{grid-template-columns:repeat(3,1fr)}#letter{height:min(430px,100vw)}
  .films{grid-template-columns:repeat(4,64vw);overflow-x:auto;margin-inline:calc(var(--pad)*-1);padding:0 var(--pad) 14px;scroll-snap-type:x proximity;scroll-padding-left:var(--pad)}
- .films li{scroll-snap-align:start}.aicn img{margin-bottom:56px}
+ .films li{scroll-snap-align:start}
 }
 @media(max-width:640px){
  body{font-size:16.5px}h2{font-size:clamp(28px,7.7vw,38px)}
@@ -138,26 +183,30 @@ footer span{margin-right:auto}
  .four{padding-top:12px}.four a{letter-spacing:.06em;margin-right:0;font-size:15px;padding:10px 0}
  .list a{grid-template-columns:1fr;gap:4px;padding:18px 44px 18px 0}
  .plane{width:30px;height:24px}
+ .wall{grid-template-columns:1fr 1fr}.s i{font-size:52px}.s b{font-size:15.5px}
+ .cols,.teach .cols{gap:22px;margin-top:22px}.teach .cols img{aspect-ratio:3/2}.big li{padding:10px 0;font-size:18px}.dates li{grid-template-columns:54px 1fr;gap:12px;padding:9px 0}.card .in{padding-block:76px 40px}.cols p{margin:8px 0 18px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){.fly{height:auto}.stage{position:relative;height:auto;min-height:100vh}.steps{gap:22px;margin-top:40px}.steps li{grid-area:auto;opacity:1;transform:none}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#stories">跳到內容</a>
 <header class="bar"><div class="shell">
   <a class="name" href="#top">霄凌 Lawliet</a>
-  <nav aria-label="主選單"><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#certs">證照</a><a href="#own">品牌</a></nav>
+  <nav aria-label="主選單"><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#own">產品</a><a href="#certs">證照</a></nav>
   <a class="btn" href="#contact">談合作</a>
-  <details class="more"><summary>選單</summary><div><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#certs">證照</a><a href="#own">品牌</a></div></details>
+  <details class="more"><summary>選單</summary><div><a href="#stories">故事</a><a href="#films">影片</a><a href="#work">合作</a><a href="#own">產品</a><a href="#certs">證照</a></div></details>
 </div></header>
 
 <main>
 <section class="hero"><div class="shell">
   <svg class="art-d" viewBox="40 0 1360 636" aria-hidden="true" focusable="false"><defs><clipPath id="c-art-d"><path d="M40 342V70H115.7V167.7H216.1V70H291.8V342H216.1V240.1H115.7V342ZM423.7 346.7Q382.9 346.7 355.4 332.3Q327.8 317.9 313.7 289.8Q299.7 261.6 299.7 220.5V70H375.4V217.6Q375.4 246.2 387.8 263.1Q400.2 280 423.6 280Q447.2 280 459.7 263.1Q472.2 246.2 472.2 217.6V70H547.9V220.5Q547.9 261.6 533.8 289.8Q519.8 317.9 492.2 332.3Q464.6 346.7 423.7 346.7ZM555.5 342V70H668.8L693 167.9Q695.1 174.8 697.6 186.1Q700.1 197.4 702.6 209.6Q705.2 221.8 707 231.4H709.4Q711 223.4 713.5 212.3Q715.9 201.3 718.5 189.4Q721.2 177.5 723.5 167.9L747.7 70H857.3V342H783V232.4Q783 219.9 783.2 205.9Q783.4 191.9 783.6 178.8Q783.9 165.8 783.9 156.8H781.3Q779.6 165.4 777.1 176.8Q774.6 188.3 772.1 199.4Q769.5 210.6 767.2 218.7L735.2 342H672.5L640.3 218.7Q637.6 208.1 634.8 196.6Q632 185 629.9 174.4Q627.7 163.8 626.3 157H623.7Q624 164.9 624.2 177.4Q624.5 189.8 624.6 204.1Q624.8 218.4 624.8 232.4V342ZM864.9 342 960.3 70H1045.6L1141 342H1060.2L1048.8 305H954L942.8 342ZM974 240.3H1028.9L1015.6 195.5Q1014.5 191.7 1012.9 185.7Q1011.3 179.8 1009.5 172.7Q1007.7 165.6 1006 158.6Q1004.3 151.7 1002.9 146.1H1000.5Q998.8 153 996.5 161.9Q994.1 170.8 991.8 179.7Q989.4 188.6 987.4 195.5ZM1148.7 342V70H1214L1305.4 176.5Q1307.8 179.4 1311.9 184.9Q1316 190.4 1320.3 196.2Q1324.7 202 1327.6 206.1L1330.1 205.8Q1330 197.8 1330 187.8Q1330 177.8 1330 170.5V70H1400.1V342H1335.4L1243.2 234.2Q1237 226.9 1231.1 219.4Q1225.1 211.9 1221.1 206.4L1218.7 206.7Q1218.9 213.1 1218.9 222.1Q1218.9 231 1218.9 238.4V342ZM40 626V354H306.8V420.6H139.1V466.8H285V532.1H139.1V626ZM316.8 626V354H415.9V626ZM426.2 626V354H646.3Q678.7 354 700.4 366.5Q722.1 379 733 399.2Q743.9 419.4 743.9 442.7Q743.9 469.5 731 490.3Q718.1 511.1 694.4 523.6L751.4 626H639.8L595.9 538.2H525.3V626ZM525.3 473.7H615.7Q627.1 473.7 634.9 466.3Q642.7 458.9 642.7 446.1Q642.7 437.8 639.1 431.8Q635.5 425.8 629.5 422.5Q623.5 419.2 615.7 419.2H525.3ZM924.5 630.7Q890.4 630.7 860.9 626.6Q831.4 622.4 809.1 612.4Q786.8 602.3 774.1 584.3Q761.5 566.3 761.5 539Q761.5 538.2 761.5 536.8Q761.5 535.5 761.9 533.9H857.3Q856.9 535.5 856.9 536.8Q856.9 538.2 856.9 539.4Q856.9 551.3 864.2 557.6Q871.5 563.9 884.7 566.1Q897.9 568.3 914.9 568.3Q921.6 568.3 928.9 568.1Q936.3 567.9 943.2 566.9Q950.1 565.9 955.7 563.9Q961.3 562 964.6 558.6Q968 555.2 968 550.1Q968 542.8 959.5 538.7Q951.1 534.5 936.6 531.9Q922.2 529.3 904.3 527Q886.5 524.7 867.3 521.3Q848 517.8 830.2 512Q812.3 506.2 797.9 496.6Q783.5 486.9 775 472.1Q766.6 457.3 766.6 436.2Q766.6 412.5 778.6 395.9Q790.7 379.3 811.4 369Q832.2 358.7 859 354Q885.7 349.3 914.9 349.3Q944.8 349.3 971 354Q997.2 358.7 1017.3 368.8Q1037.5 378.8 1049 394.7Q1060.5 410.7 1060.7 433.1V437.8H966.1V436.2Q966.1 428.7 961.3 422.5Q956.6 416.2 946.2 412.4Q935.7 408.6 918.7 408.6Q901.9 408.6 890.6 410.9Q879.2 413.3 873.7 417.5Q868.2 421.6 868.2 426.3Q868.2 433.6 876.7 437.9Q885.1 442.2 899.5 444.9Q914 447.5 931.8 449.8Q949.7 452.1 968.9 455.2Q988.1 458.4 1006 463.8Q1023.8 469.2 1038.3 478.5Q1052.7 487.7 1061.2 501.6Q1069.6 515.6 1069.6 535.9Q1069.6 569.5 1050.6 590.4Q1031.7 611.4 998.9 621.1Q966 630.7 924.5 630.7ZM1190.5 626V426.5H1079.9V354H1400V426.5H1289.6V626Z"/></clipPath><clipPath id="p-art-d"><rect x="0" y="-60" width="1440" height="686"/></clipPath></defs><g clip-path="url(#c-art-d)"><image class="sky" href="img/planes.webp" x="0" y="-70" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g><g clip-path="url(#p-art-d)"><image class="man" href="img/lawliet.webp" x="570" y="2" width="329" height="782"/></g></svg><svg class="art-m" viewBox="14 0 362 404" aria-hidden="true" focusable="false"><defs><clipPath id="c-art-m"><path d="M14 216V44H38.7V105.5H50.4V44H75V216H50.4V138H38.7V216ZM109.5 217.6Q94 217.6 86.7 205.5Q79.3 193.4 79.3 170V44H103.4V168.6Q103.4 172.9 103.8 176.9Q104.1 180.8 105.4 183.4Q106.7 185.9 109.5 185.9Q112.4 185.9 113.7 183.4Q114.9 180.9 115.2 176.9Q115.6 172.9 115.6 168.6V44H139.7V170Q139.7 193.4 132.3 205.5Q125 217.6 109.5 217.6ZM144 216V44H181.8L192.2 148.9L202.5 44H240.7V216H218V92.1L203.7 216H181.5L166.4 92.1V216ZM245 216 257 44H299L310.8 216H287.3L285.6 188.2H270.6L269.1 216ZM272.4 160.8H283.7L278.2 73.3H277.1ZM315.1 216V44H340.6L352 126.4V44H376V216H351.8L339.4 130V216ZM14 396V224H81.3V257.5H47.9V284.9H79.6V318H47.9V396ZM87.2 396V224H119.8V396ZM125.6 396V224H177.3Q190.2 224 196.8 230Q203.4 236 205.7 246.8Q207.9 257.6 207.9 272.2Q207.9 286.3 204.4 294.7Q200.9 303.1 191.3 306.3Q199.2 307.9 202.4 314.3Q205.6 320.8 205.6 330.9V396H172.4V328.7Q172.4 321.1 169.4 319.3Q166.4 317.5 159.7 317.5V396ZM159.9 287.7H168Q175 287.7 175 272.2Q175 262.1 173.5 259Q171.9 255.9 167.7 255.9H159.9ZM257.2 397.6Q234.2 397.6 224 385.8Q213.8 374.1 213.8 348.5V331.7H247.1V353.2Q247.1 359.2 248.9 362.5Q250.6 365.9 255 365.9Q259.6 365.9 261.4 363.2Q263.2 360.4 263.2 354.2Q263.2 346.3 261.6 340.9Q260.1 335.6 256.3 330.8Q252.5 325.9 245.9 319.5L230.7 304.8Q213.8 288.5 213.8 267.5Q213.8 245.5 223.8 234Q233.8 222.4 252.7 222.4Q275.9 222.4 285.6 235Q295.3 247.7 295.3 273.4H261.1V261.5Q261.1 258 259.1 256.1Q257.1 254.1 253.8 254.1Q249.8 254.1 247.9 256.4Q246 258.7 246 262.3Q246 265.9 248 270.1Q249.9 274.3 255.5 279.8L274.9 298.9Q280.8 304.5 285.6 310.8Q290.5 317.1 293.5 325.5Q296.5 333.8 296.5 345.9Q296.5 370.1 287.7 383.8Q278.9 397.6 257.2 397.6ZM322.3 396V257H302.3V224H376V257H356V396Z"/></clipPath><clipPath id="p-art-m"><rect x="0" y="-60" width="390" height="456"/></clipPath></defs><g clip-path="url(#c-art-m)"><image class="sky" href="img/planes.webp" x="-165" y="14" width="721" height="402" preserveAspectRatio="xMidYMid slice"/></g><g clip-path="url(#p-art-m)"><image class="man" href="img/lawliet.webp" x="119" y="30" width="162" height="384"/></g></svg>
-  <ul class="four"><li><a href="#training">企業內訓</a></li><li><a href="#ai">AI 導入</a></li><li><a href="#hr">HR 顧問</a></li><li><a href="#stories">職場故事</a></li></ul>
+  <ul class="four"><li><a href="#ai">AI 應用架構</a></li><li><a href="#training">企業內訓</a></li><li><a href="#own">產品開發</a></li><li><a href="#stories">職場故事</a></li></ul>
   <div class="say">
     <h1>讓 AI 處理重複，<br>讓人做只有人能做的事。</h1>
-    <div><p>我是霄凌（Lawliet Huang），一個懂 AI 的 HR。我幫公司把 AI 用進日常工作，也在 Threads 和 Instagram 說職場上沒人說破的事。</p>
+    <div class="me"><p class="role">AI 應用架構師，<br>也是一個夢想家。</p>
+    <p>我是霄凌（Lawliet Huang）。很多人的想法停在「如果有人能幫我做出來就好了」，我做的就是後面那一段：用 AI 把它變成一套流程、一堂課，或一個真的上線的產品。</p>
+    <p>我懂 AI，也懂人和組織。你負責夢，我陪你把它做出來。</p>
     <div class="act"><a class="btn" href="#contact">談合作</a><a class="btn line" href="#stories">先看我寫的故事</a></div></div>
   </div>
 </div></section>
@@ -186,52 +235,153 @@ footer span{margin-right:auto}
   <div class="act" style="margin-top:34px"><a class="btn line" href="https://www.instagram.com/lawliet_huang/" target="_blank" rel="noopener">到 Instagram 看全部</a></div>
 </div></section>
 
-<section class="work spread" id="work"><div class="shell">
-  <h2>把 AI 和制度，<br>變成明天就能用的做法</h2>
-  <div class="train" id="training">
-    <div class="pics"><img src="img/class-1.webp" width="960" height="940" loading="lazy" alt="霄凌站在投影幕前，對滿座的學員講 AI 工具"><img src="img/class-2.webp" width="960" height="1000" loading="lazy" alt="霄凌坐在講台邊和學員對話"></div>
-    <div><h3>企業內訓與講座</h3>
-      <p>少講概念，多帶實作。依你的產業和職務準備內容，讓學員當天就做出自己的成果：筆記、簡報、報告、季刊，或主管和 HR 每天在處理的事。</p>
+<div class="deep">
+<section class="fly" id="work"><div class="stage">
+  <div class="skyup" aria-hidden="true"></div>
+  <canvas id="sheet" aria-hidden="true"></canvas>
+  <div class="shell copy">
+    <h2>把 AI 和制度，<br>變成明天就能用的做法</h2>
+    <ol class="steps">
+      <li><b>先攤開來看</b><span>你們每天在做什麼、哪一件最花時間，全部寫下來。</span></li>
+      <li><b>一起動手摺</b><span>挑最值得的那一件，把 AI、流程和負責的人，摺進同一個做法。</span></li>
+      <li><b>放手讓它飛</b><span>團隊自己會用、自己會改，明天上班就派得上用場。</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="stack" aria-label="合作項目">
+  <article class="card teach" id="training"><div class="shell in">
+    <svg class="teach art-d" viewBox="40 0 1360 264" aria-hidden="true" focusable="false"><defs><clipPath id="c-teachart-d"><path d="M130.3 258V74.6H40V8H301.4V74.6H211.2V258ZM309.8 258V8H541.1V69.2H390.9V102.5H520V160.7H390.9V196.8H543.7V258ZM551.8 258 653.8 8H745L847 258H760.6L748.4 224H647.1L635 258ZM668.5 164.6H727.1L712.9 123.4Q711.7 119.8 710 114.4Q708.3 108.9 706.4 102.4Q704.5 95.9 702.7 89.5Q700.8 83.1 699.3 78H696.7Q695 84.3 692.4 92.5Q689.9 100.6 687.4 108.8Q684.9 117 682.7 123.4ZM994.2 262.4Q947.8 262.4 917 247.7Q886.1 233.1 870.6 204.3Q855.2 175.5 855.2 133Q855.2 70.1 890.6 36.9Q926 3.6 994.6 3.6Q1032.8 3.6 1061.5 16.6Q1090.3 29.6 1106.4 53.7Q1122.5 77.8 1122.5 110.8H1044.4Q1044.4 97.1 1038.3 86.8Q1032.1 76.4 1020.8 70.6Q1009.5 64.8 993.6 64.8Q974.2 64.8 961.9 72.7Q949.6 80.6 943.9 94.3Q938.2 108 938.2 125.2V140.6Q938.2 157.4 944 171.2Q949.8 185 961.7 193.1Q973.6 201.2 992.4 201.2Q1010 201.2 1022.1 195.7Q1034.2 190.3 1040.5 180.2Q1046.8 170.2 1046.8 156.6H1122.5Q1122.5 188.7 1107.3 212.6Q1092 236.4 1063.3 249.4Q1034.7 262.4 994.2 262.4ZM1130.7 258V8H1211.6V97.8H1318.9V8H1399.8V258H1318.9V164.4H1211.6V258Z"/></clipPath></defs><g clip-path="url(#c-teachart-d)"><image class="sky" href="img/class.webp" x="0" y="-374" width="1440" height="975" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="teachm art-m" viewBox="14 0 362 132" aria-hidden="true" focusable="false"><defs><clipPath id="c-teachmart-m"><path d="M31.2 126V27.4H14V4H77.2V27.4H60V126ZM82.2 126V4H140V27.6H111.6V51.3H138.9V74.3H111.6V102.2H141.9V126ZM147 126 160.9 4H209.9L223.6 126H196.3L194.2 106.3H176.8L175 126ZM178.9 86.8H192L185.7 24.8H184.4ZM263.4 127.1Q247.8 127.1 238.2 118.9Q228.7 110.6 228.7 95.8V39.5Q228.7 21.7 237 12.3Q245.3 2.9 264.1 2.9Q274.4 2.9 282.4 6.1Q290.4 9.3 295 15.6Q299.6 22 299.6 31.6V52.7H270.8V34.6Q270.8 29.2 269.2 27.3Q267.5 25.3 264.1 25.3Q260.1 25.3 258.7 27.8Q257.3 30.3 257.3 34.4V95.4Q257.3 100.5 259.1 102.6Q260.8 104.7 264.1 104.7Q267.8 104.7 269.3 102.1Q270.8 99.5 270.8 95.4V73.5H299.9V96.5Q299.9 112.6 290.3 119.9Q280.7 127.1 263.4 127.1ZM304.9 126V4H333.7V47.6H347.3V4H376V126H347.3V70.7H333.7V126Z"/></clipPath></defs><g clip-path="url(#c-teachmart-m)"><image class="sky" href="img/class.webp" x="-26" y="-91" width="442" height="299" preserveAspectRatio="xMidYMid slice"/></g></svg>
+    <div class="cols"><div><h3>企業內訓與講座</h3><p>少講概念，多帶實作。依你的產業和職務準備內容，讓學員當天就做出自己的成果。</p>
+      <a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E4%BC%81%E6%A5%AD%E5%85%A7%E8%A8%93%E9%82%80%E7%B4%84">寫信邀請授課</a></div>
+      <img src="img/class-1.webp" width="960" height="940" loading="lazy" alt="霄凌站在投影幕前，對滿座的學員講 AI 工具">
       <ul class="dates">
         <li><span class="num">2027</span><div><b>適性就業輔導促進就業計畫，特聘講師</b><span>勞動部勞動力發展署 高屏澎東分署</span></div></li>
         <li><span class="num">2026</span><div><b>辦公室 AI 助理實務</b><span>盛餘股份有限公司</span></div></li>
         <li><span class="num">2026</span><div><b>AI 季刊撰寫助手</b><span>企業內訓課程</span></div></li>
         <li><span class="num">2025</span><div><b>讓 AI 搞定一切：智慧筆記與炫影簡報</b><span>高雄醫學大學附設中和紀念醫院</span></div></li>
-      </ul>
-      <a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E4%BC%81%E6%A5%AD%E5%85%A7%E8%A8%93%E9%82%80%E7%B4%84">寫信邀請授課</a></div>
-  </div>
-  <div class="two">
-    <div id="ai"><h3>AI 導入顧問</h3><p>先看你們每天在做什麼，再決定哪一件事最值得交給 AI。</p>
-      <ul><li>盤點工作流程，找出重複的部分</li><li>挑選工具，陪團隊用起來</li><li>把固定流程做成自動化</li></ul>
-      <a class="btn line" href="mailto:ianhuang.tw@gmail.com?subject=AI%20%E5%B0%8E%E5%85%A5%E8%AB%AE%E8%A9%A2">寫信談 AI 導入</a></div>
-    <div id="hr"><h3>HR 顧問</h3><p>用人資實務和數據，把招募、制度、員工關係理順。</p>
-      <ul><li>改善招募流程</li><li>設計制度，處理員工關係</li><li>把 AI 用進 HR 的日常</li></ul>
-      <a class="btn line" href="mailto:ianhuang.tw@gmail.com?subject=HR%20%E9%A1%A7%E5%95%8F%E8%AB%AE%E8%A9%A2">寫信談 HR 顧問</a></div>
-  </div>
-</div></section>
-
-<section class="spread" id="certs"><div class="shell cert">
-  <h2>懂工具，<br>也懂組織和人</h2>
-  <dl>
-    <div><dt>AI</dt><dd>經濟部 AI 應用規劃師（中級）</dd><dd>Microsoft Azure AI Fundamentals（AI-900）</dd></div>
-    <div><dt>人力資源</dt><dd>CPEA 策略性人力資源管理師</dd><dd>AI 大數據人力資源管理師</dd><dd>員工關係管理師</dd></div>
-    <div><dt>數據與行銷</dt><dd>Google Digital Garage、網路行銷、電子商務分析師</dd><dd>Google Workspace for Education Fundamentals</dd></div>
-  </dl>
-</div></section>
-
-<section class="own" id="own">
-  <div class="aicn"><img src="img/aicn.webp" width="300" height="407" loading="lazy" alt="AICN 標誌"><h2>AICN</h2><p>我共同創辦的 AI 職涯夥伴。用 AI 練面試、改履歷、看懂自己離想要的工作還差什麼，也能查勞動法規。</p><a class="btn" href="https://aicncareer.com/" target="_blank" rel="noopener">認識 AICN</a></div>
-  <div class="studio"><h2>IMAGE STUDIO</h2><p>我的音樂工作室。寫詞、編曲、混音，把講不清楚的情緒，做成聽得見的東西。</p><a class="btn" href="https://youtube.com/@imagestudio9570" target="_blank" rel="noopener">聽我的作品</a></div>
+      </ul></div>
+  </div></article>
+  <article class="card make" id="ai"><div class="shell in">
+    <svg class="build art-d" viewBox="40 0 1360 264" aria-hidden="true" focusable="false"><defs><clipPath id="c-buildart-d"><path d="M40 258V8H264.2Q287.1 8 306 15.8Q324.9 23.6 336.2 37.4Q347.5 51.2 347.5 69.4Q347.5 87.6 340.5 99.2Q333.6 110.8 322.1 117.6Q310.6 124.3 296.8 127.5V129Q312.7 131.9 325.6 139Q338.6 146.1 346.4 158.8Q354.2 171.5 354.2 191.5Q354.2 211.5 342.5 226.4Q330.8 241.3 311 249.6Q291.2 258 266.7 258ZM138.9 199.9H229.6Q240.3 199.9 246.8 194Q253.3 188.2 253.3 176.6Q253.3 171.2 250.3 166.6Q247.3 162.1 241.9 159.5Q236.5 157 229.6 157H138.9ZM138.9 105.4H222.9Q230.4 105.4 235.5 102.7Q240.7 99.9 243.7 94.8Q246.6 89.8 246.6 82.1Q246.6 74.1 239.7 68.5Q232.7 62.9 222.9 62.9H138.9ZM526.5 262.4Q473.2 262.4 437.2 249.1Q401.2 235.9 382.9 210Q364.5 184.1 364.5 146.4V8H463.3V143.6Q463.3 169.9 479.6 185.5Q495.8 201 526.3 201Q557.1 201 573.4 185.5Q589.8 169.9 589.8 143.6V8H688.6V146.4Q688.6 184.1 670.3 210Q652.1 235.9 616 249.1Q579.8 262.4 526.5 262.4ZM698.6 258V8H797.5V258ZM807.8 258V8H906.6V191.4H1076.6V258ZM1086.9 258V8H1235.9Q1287.8 8 1324.5 22.1Q1361.1 36.1 1380.5 63.9Q1399.9 91.7 1399.9 133Q1399.9 174.1 1380.5 202Q1361.1 229.9 1324.5 243.9Q1287.8 258 1235.9 258ZM1185.8 196.8H1231.7Q1248 196.8 1260.4 192.8Q1272.8 188.7 1281.3 181.3Q1289.9 173.9 1294.2 163.4Q1298.5 153 1298.5 140V125.6Q1298.5 112.6 1294.2 102.3Q1289.9 91.9 1281.3 84.5Q1272.8 77.1 1260.4 73.1Q1248 69.2 1231.7 69.2H1185.8Z"/></clipPath></defs><g clip-path="url(#c-buildart-d)"><image class="sky" href="img/planes.webp" x="0" y="-285" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="buildm art-m" viewBox="14 0 362 132" aria-hidden="true" focusable="false"><defs><clipPath id="c-buildmart-m"><path d="M14 126V4H58.4Q76.3 4 84.5 10.5Q92.6 17 92.6 31.9V37.2Q92.6 45.8 88.5 51.1Q84.3 56.5 75.8 58.1Q86.9 60.2 90.7 67.9Q94.5 75.5 94.5 86.6Q94.5 98.4 91.5 107.3Q88.5 116.2 80.7 121.1Q72.9 126 58.4 126ZM46 50H52.7Q57.3 50 58.6 47.3Q59.9 44.7 59.9 41V28.7Q59.9 22.9 52.9 22.9H46ZM49.3 104.5Q62.1 104.5 62.1 95.5V80.2Q62.1 75.1 60 72Q57.9 69 52.1 69H46V104.4Q48.1 104.5 49.3 104.5ZM140.1 127.1Q119.6 127.1 109.9 118.5Q100.2 110 100.2 93.4V4H132.1V92.4Q132.1 95.4 132.5 98.2Q133 101 134.7 102.8Q136.4 104.7 140.1 104.7Q143.9 104.7 145.6 102.9Q147.3 101.1 147.7 98.3Q148.1 95.4 148.1 92.4V4H179.9V93.4Q179.9 110 170.3 118.5Q160.6 127.1 140.1 127.1ZM185.7 126V4H217.4V126ZM223.1 126V4H255.9V105.2H289.6V126ZM295.3 126V4H340.4Q358.1 4 367.1 11.3Q376 18.6 376 32.7V89.8Q376 107.1 367.8 116.6Q359.7 126 339.3 126ZM328.3 104.4H334Q343 104.4 343 97.9V35Q343 28.9 340.8 27.1Q338.6 25.3 331.9 25.3H328.3Z"/></clipPath></defs><g clip-path="url(#c-buildmart-m)"><image class="sky" href="img/planes.webp" x="-26" y="-63" width="442" height="247" preserveAspectRatio="xMidYMid slice"/></g></svg>
+    <div class="cols"><div><h3>AI 應用架構與導入</h3><p>先看你們每天在做什麼，再決定哪一件事最值得交給 AI。從想法、流程到上線，一路做到能用。</p>
+      <a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=AI%20%E5%B0%8E%E5%85%A5%E8%AB%AE%E8%A9%A2">寫信談 AI 導入</a></div>
+      <ul class="big"><li>盤點工作流程，找出重複的部分</li><li>設計 AI 怎麼接手、人在哪裡把關</li><li>把固定流程做成自動化，或做成一個產品</li></ul></div>
+  </div></article>
+  <article class="card people" id="hr"><div class="shell in">
+    <svg class="people art-d" viewBox="40 0 1360 264" aria-hidden="true" focusable="false"><defs><clipPath id="c-peopleart-d"><path d="M40 258V8H191.2Q211.8 8 227.6 18.9Q243.4 29.8 252.2 49.2Q261 68.7 261 94.1Q261 120.3 252.1 139.9Q243.1 159.5 227.3 170.3Q211.5 181 191.2 181H112.9V258ZM112.9 120.5H169.2Q180.6 120.5 186.1 113.9Q191.7 107.3 191.7 94.6Q191.7 85.9 189.2 80.3Q186.7 74.6 181.7 71.8Q176.8 68.9 169.2 68.9H112.9ZM268.6 258V8H477.1V69.2H341.7V102.5H458.2V160.7H341.7V196.8H479.5V258ZM616.9 262.4Q576.7 262.4 547.5 247.2Q518.2 232.1 502.5 203.2Q486.8 174.3 486.8 133.1Q486.8 91.5 502.5 62.6Q518.2 33.7 547.5 18.7Q576.7 3.6 616.9 3.6Q657.7 3.6 686.7 18.7Q715.8 33.7 731.5 62.6Q747.2 91.5 747.2 133.1Q747.2 174.3 731.5 203.2Q715.8 232.1 686.7 247.2Q657.7 262.4 616.9 262.4ZM617 201.2Q630 201.2 640.4 196.8Q650.7 192.4 657.9 184.3Q665.1 176.1 668.8 164.9Q672.4 153.6 672.4 140.4V125.2Q672.4 112 668.8 100.8Q665.1 89.7 657.9 81.6Q650.7 73.6 640.4 69.2Q630 64.8 617 64.8Q603.9 64.8 593.6 69.2Q583.2 73.6 576.1 81.6Q569 89.7 565.3 100.8Q561.7 112 561.7 125.2V140.4Q561.7 153.6 565.3 164.9Q569 176.1 576.1 184.3Q583.2 192.4 593.6 196.8Q603.9 201.2 617 201.2ZM754.7 258V8H905.9Q926.5 8 942.3 18.9Q958.1 29.8 966.9 49.2Q975.7 68.7 975.7 94.1Q975.7 120.3 966.7 139.9Q957.7 159.5 942 170.3Q926.2 181 905.9 181H827.6V258ZM827.6 120.5H883.8Q895.3 120.5 900.8 113.9Q906.4 107.3 906.4 94.6Q906.4 85.9 903.9 80.3Q901.4 74.6 896.4 71.8Q891.4 68.9 883.8 68.9H827.6ZM983.2 258V8H1056.2V191.4H1181.6V258ZM1189.2 258V8H1397.7V69.2H1262.4V102.5H1378.8V160.7H1262.4V196.8H1400.1V258Z"/></clipPath></defs><g clip-path="url(#c-peopleart-d)"><image class="sky" href="img/planes.webp" x="0" y="-285" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="peoplem art-m" viewBox="14 0 362 132" aria-hidden="true" focusable="false"><defs><clipPath id="c-peoplemart-m"><path d="M14 126V4H47.3Q57.7 4 63.9 8.5Q70 13 72.6 21.3Q75.3 29.6 75.3 41.2Q75.3 52.2 73.1 60.5Q70.8 68.7 65.2 73.2Q59.5 77.7 49 77.7H38.8V126ZM38.8 55.8H40.2Q47.2 55.8 48.8 52Q50.4 48.2 50.4 40.7Q50.4 33.8 48.8 30Q47.3 26.3 41.6 26.3H38.8ZM79.7 126V4H130.1V27.6H105.3V51.3H129.1V74.3H105.3V102.2H131.8V126ZM167.2 127.1Q152.1 127.1 144.1 118.3Q136.2 109.4 136.2 92.7V34.8Q136.2 19.1 144.1 11Q152 2.9 167.2 2.9Q182.5 2.9 190.4 11Q198.3 19.1 198.3 34.8V92.7Q198.3 109.4 190.3 118.3Q182.3 127.1 167.2 127.1ZM167.4 104.7Q173.2 104.7 173.2 93.9V34.4Q173.2 25.3 167.6 25.3Q161.3 25.3 161.3 34.6V94Q161.3 99.7 162.7 102.2Q164.2 104.7 167.4 104.7ZM202.7 126V4H236Q246.5 4 252.6 8.5Q258.7 13 261.4 21.3Q264 29.6 264 41.2Q264 52.2 261.8 60.5Q259.6 68.7 253.9 73.2Q248.2 77.7 237.7 77.7H227.5V126ZM227.5 55.8H228.9Q235.9 55.8 237.5 52Q239.1 48.2 239.1 40.7Q239.1 33.8 237.6 30Q236 26.3 230.3 26.3H227.5ZM268.4 126V4H293.6V105.2H319.5V126ZM323.9 126V4H374.4V27.6H349.6V51.3H373.4V74.3H349.6V102.2H376V126Z"/></clipPath></defs><g clip-path="url(#c-peoplemart-m)"><image class="sky" href="img/planes.webp" x="-26" y="-63" width="442" height="247" preserveAspectRatio="xMidYMid slice"/></g></svg>
+    <div class="cols"><div><h3>組織與人才顧問</h3><p>工具再好，也要有人願意用。用人資實務和數據，把招募、制度和員工關係理順。</p>
+      <a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E7%B5%84%E7%B9%94%E9%A1%A7%E5%95%8F%E8%AB%AE%E8%A9%A2">寫信談組織顧問</a></div>
+      <ul class="big"><li>改善招募流程</li><li>設計制度，處理員工關係</li><li>把 AI 用進人資的日常</li></ul></div>
+  </div></article>
 </section>
 
-<section class="end spread" id="contact" style="padding-bottom:0"><div class="shell">
-  <div class="talk"><div><h2>想合作，<br>先說說你的狀況</h2><p style="margin-top:16px">授課、顧問、品牌合作都可以。寫下你的公司、想解決的事和大概時間，通常 24 小時內回覆。</p></div>
-  <div class="act"><a class="btn" href="mailto:ianhuang.tw@gmail.com?subject=%E5%90%88%E4%BD%9C%E9%82%80%E7%B4%84">寫信到 ianhuang.tw@gmail.com</a><button class="btn line" id="copy" type="button">複製信箱</button></div></div>
-  <svg class="end-d" viewBox="40 0 1360 300" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-d"><path d="M181.1 294.9Q151.6 294.9 126 290.6Q100.5 286.3 81.2 276Q61.9 265.6 51 247.1Q40 228.5 40 200.5Q40 199.7 40 198.2Q40 196.8 40.4 195.2H123Q122.6 196.8 122.6 198.2Q122.6 199.7 122.6 200.9Q122.6 213.1 128.9 219.6Q135.2 226.1 146.7 228.3Q158.1 230.6 172.8 230.6Q178.6 230.6 184.9 230.4Q191.3 230.2 197.3 229.2Q203.2 228.1 208.1 226.1Q212.9 224.1 215.8 220.6Q218.7 217.2 218.7 211.9Q218.7 204.4 211.4 200.1Q204.1 195.9 191.6 193.2Q179.1 190.5 163.7 188.1Q148.2 185.7 131.6 182.2Q114.9 178.7 99.5 172.7Q84 166.7 71.5 156.8Q59 146.9 51.7 131.6Q44.4 116.4 44.4 94.7Q44.4 70.2 54.8 53.1Q65.3 36 83.2 25.5Q101.2 14.9 124.4 10Q147.5 5.1 172.8 5.1Q198.6 5.1 221.3 10Q244 14.8 261.4 25.2Q278.9 35.5 288.8 51.9Q298.8 68.3 299 91.4V96.3H217.1V94.7Q217.1 86.9 213 80.5Q208.9 74.1 199.9 70.1Q190.8 66.2 176.1 66.2Q161.5 66.2 151.7 68.6Q141.9 71 137.2 75.3Q132.4 79.6 132.4 84.5Q132.4 92 139.7 96.4Q147 100.8 159.5 103.5Q172 106.2 187.4 108.6Q202.9 111 219.5 114.2Q236.2 117.5 251.6 123Q267.1 128.6 279.6 138.1Q292.1 147.6 299.4 162Q306.7 176.3 306.7 197.2Q306.7 231.8 290.3 253.4Q273.9 274.9 245.5 284.9Q217.1 294.9 181.1 294.9ZM315.6 290 423.6 10H520.3L628.4 290H536.8L523.8 251.9H416.5L403.7 290ZM439.2 185.3H501.3L486.3 139.2Q485 135.2 483.2 129.1Q481.4 123 479.4 115.7Q477.3 108.4 475.4 101.3Q473.5 94.1 471.8 88.4H469.1Q467.3 95.5 464.6 104.6Q461.9 113.7 459.3 122.9Q456.6 132.1 454.3 139.2ZM750.6 290V180.4L636.9 10H736.5L794.2 103.9H796.2L853.9 10H949.1L836.3 180.4V290ZM1028.3 290V10H1114V290ZM1218.7 290V84.6H1123V10H1400V84.6H1304.4V290Z"/></clipPath></defs><g clip-path="url(#c-end-d)"><image class="sky" href="img/planes.webp" x="0" y="-268" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="end-m" viewBox="14 0 362 170" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-m"><path d="M50.8 165.4Q31.3 165.4 22.6 154.7Q14 143.9 14 120.4V104.9H42.2V124.7Q42.2 130.2 43.7 133.3Q45.2 136.3 48.9 136.3Q52.8 136.3 54.3 133.8Q55.8 131.3 55.8 125.6Q55.8 118.3 54.5 113.4Q53.2 108.5 50 104.1Q46.8 99.6 41.2 93.7L28.3 80.2Q14 65.2 14 45.9Q14 25.8 22.5 15.2Q30.9 4.6 47 4.6Q66.6 4.6 74.8 16.1Q83.1 27.7 83.1 51.3H54V40.5Q54 37.2 52.4 35.4Q50.7 33.7 47.9 33.7Q44.5 33.7 42.9 35.8Q41.3 37.9 41.3 41.2Q41.3 44.5 42.9 48.4Q44.6 52.2 49.3 57.3L65.8 74.8Q70.7 80 74.9 85.8Q79 91.6 81.5 99.2Q84 106.9 84 117.9Q84 140.2 76.6 152.8Q69.2 165.4 50.8 165.4ZM89.7 164 103.5 6H151.9L165.4 164H138.4L136.4 138.5H119.2L117.4 164ZM121.3 113.3H134.2L128 32.9H126.7ZM193.9 164V112L171.1 6H199.4L207.4 59.5L215.3 6H243.5L220.8 112V164ZM280.3 164V6H307.9V164ZM330.5 164V36.3H313.6V6H376V36.3H359.1V164Z"/></clipPath></defs><g clip-path="url(#c-end-m)"><image class="sky" href="img/planes.webp" x="-26" y="-43" width="442" height="247" preserveAspectRatio="xMidYMid slice"/></g></svg>
+<section class="made" id="own"><div class="shell">
+  <div class="top"><h2>不只會講，<br>我們真的做出來</h2><p>我和團隊從想法、設計到上線，一起做出來的三個 AI 產品。都已經上線，現在就能打開來用。</p></div></div>
+  <div class="doors" id="doors">
+    <article class="door on mori"><img class="bg" src="img/mori.webp" width="1500" height="844" loading="lazy" alt="Mori Studio 的 3D 辦公室，六隻動物同事坐在電腦前工作">
+      <div class="txt"><h3>Mori Studio<small>沐日工作室</small></h3><p class="one">六位動物小編，幫你經營 Threads。</p>
+      <div class="rest"><p>排班、挑題、寫稿、檢查、回留言、看數據，六位 AI 同事各管一段。發出去之前先給你看，你只需要拍板。</p><a class="btn" href="https://mori-studio.aicncareer.com/" target="_blank" rel="noopener">打開 Mori Studio</a></div></div></article>
+    <article class="door quant"><img class="bg" src="img/quant.webp" width="1600" height="725" loading="lazy" alt="QuantLens 的主視覺，深藍色背景上一條發光的走勢線">
+      <div class="txt"><h3>QuantLens<small>量鏡</small></h3><p class="one">穿透市場雜訊，看見真實數字。</p>
+      <div class="rest"><p>用公開的公式，替台股、美股和 ETF 做健康檢查，也能看出你買的幾檔 ETF 是不是都押在同一家公司。</p><a class="btn" href="https://quantlens.aicncareer.com/" target="_blank" rel="noopener">打開 QuantLens</a><p class="fine">內容僅供量化研究與資訊參考，不是投資建議。</p></div></div></article>
+    <article class="door aicn"><img class="bg" src="img/aicn-wolf.webp" width="1500" height="926" loading="lazy" alt="AICN 的 AI 夥伴 Lawliet，一隻穿深色斗篷的白狼，站在書房裡">
+      <div class="txt"><h3>AICN<small>AI 職涯夥伴</small></h3><p class="one">換工作這件事，不用一個人扛。</p>
+      <div class="rest"><p>用 AI 練面試、改履歷，看懂自己離想要的工作還差什麼，也能查勞動法規。</p><a class="btn" href="https://aicncareer.com/" target="_blank" rel="noopener">打開 AICN</a></div></div></article>
+  </div>
+</section>
+
+<section class="certs" id="certs"><div class="shell">
+  <div class="top"><h2>懂 AI，懂人，<br>也懂生意</h2><p>十張證照，貼成一面郵票牆。每一張都可以拖著玩。</p></div>
+  <ul class="wall" id="wall">
+    <li class="s r"><i>AI</i><b>AI 應用規劃師<br>中級</b><span>經濟部</span></li>
+    <li class="s c"><i>商務</i><b>TBSA 商務企劃<br>能力進階檢定</b><span>台灣商務策劃協會</span></li>
+    <li class="s t"><i>AI</i><b>Azure AI<br>Fundamentals</b><span>Microsoft AI-900</span></li>
+    <li class="s d"><i>人</i><b>策略性人力資源<br>管理師</b><span>CPEA</span></li>
+    <li class="s c"><i>人</i><b>AI 大數據<br>人力資源管理師</b></li>
+    <li class="s t"><i>人</i><b>員工關係<br>管理師</b></li>
+    <li class="s d"><i>商務</i><b>電子商務<br>分析師</b></li>
+    <li class="s r"><i>商務</i><b>Digital<br>Garage</b><span>Google</span></li>
+    <li class="s c"><i>AI</i><b>Workspace for Education<br>Fundamentals</b><span>Google</span></li>
+    <li class="s t"><i>商務</i><b>網路行銷</b></li>
+  </ul>
 </div></section>
+
+<section class="studio"><img src="img/stage.webp" width="1500" height="1002" loading="lazy" alt="霄凌在舞台上拿著麥克風演唱"><canvas id="wave" aria-hidden="true"></canvas>
+  <div class="shell"><h2>IMAGE STUDIO</h2><div><p>我的音樂工作室。寫詞、編曲、混音，把講不清楚的情緒，做成聽得見的東西。</p><a class="btn" href="https://youtube.com/@imagestudio9570" target="_blank" rel="noopener">聽我的作品</a></div></div></section>
+
+<section class="end" id="contact"><div class="shell">
+  <div class="talk"><div><h2>你的想法，<br>寫在這張紙上</h2><p style="margin-top:16px">授課、顧問、做產品、品牌合作都可以。寫一句你想做的事，我把它摺成飛機，再打開你的信箱寄給我。通常 24 小時內回覆。</p>
+    <form id="send"><label for="msg">你想做的事</label><textarea id="msg" maxlength="60" rows="2" placeholder="例如：想讓 30 位主管學會用 AI 做報告"></textarea>
+    <div class="act"><button class="btn" type="submit">摺成飛機寄給我</button><button class="btn line" id="copy" type="button">複製信箱</button></div><p class="fine">也可以直接寫到 <a href="mailto:ianhuang.tw@gmail.com?subject=%E5%90%88%E4%BD%9C%E9%82%80%E7%B4%84">ianhuang.tw@gmail.com</a></p></form></div>
+    <canvas id="letter" aria-hidden="true"></canvas></div>
+</div></section>
+</div>
+<div class="outro"><div class="shell"><svg class="end-d" viewBox="40 0 1360 300" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-d"><path d="M181.1 294.9Q151.6 294.9 126 290.6Q100.5 286.3 81.2 276Q61.9 265.6 51 247.1Q40 228.5 40 200.5Q40 199.7 40 198.2Q40 196.8 40.4 195.2H123Q122.6 196.8 122.6 198.2Q122.6 199.7 122.6 200.9Q122.6 213.1 128.9 219.6Q135.2 226.1 146.7 228.3Q158.1 230.6 172.8 230.6Q178.6 230.6 184.9 230.4Q191.3 230.2 197.3 229.2Q203.2 228.1 208.1 226.1Q212.9 224.1 215.8 220.6Q218.7 217.2 218.7 211.9Q218.7 204.4 211.4 200.1Q204.1 195.9 191.6 193.2Q179.1 190.5 163.7 188.1Q148.2 185.7 131.6 182.2Q114.9 178.7 99.5 172.7Q84 166.7 71.5 156.8Q59 146.9 51.7 131.6Q44.4 116.4 44.4 94.7Q44.4 70.2 54.8 53.1Q65.3 36 83.2 25.5Q101.2 14.9 124.4 10Q147.5 5.1 172.8 5.1Q198.6 5.1 221.3 10Q244 14.8 261.4 25.2Q278.9 35.5 288.8 51.9Q298.8 68.3 299 91.4V96.3H217.1V94.7Q217.1 86.9 213 80.5Q208.9 74.1 199.9 70.1Q190.8 66.2 176.1 66.2Q161.5 66.2 151.7 68.6Q141.9 71 137.2 75.3Q132.4 79.6 132.4 84.5Q132.4 92 139.7 96.4Q147 100.8 159.5 103.5Q172 106.2 187.4 108.6Q202.9 111 219.5 114.2Q236.2 117.5 251.6 123Q267.1 128.6 279.6 138.1Q292.1 147.6 299.4 162Q306.7 176.3 306.7 197.2Q306.7 231.8 290.3 253.4Q273.9 274.9 245.5 284.9Q217.1 294.9 181.1 294.9ZM315.6 290 423.6 10H520.3L628.4 290H536.8L523.8 251.9H416.5L403.7 290ZM439.2 185.3H501.3L486.3 139.2Q485 135.2 483.2 129.1Q481.4 123 479.4 115.7Q477.3 108.4 475.4 101.3Q473.5 94.1 471.8 88.4H469.1Q467.3 95.5 464.6 104.6Q461.9 113.7 459.3 122.9Q456.6 132.1 454.3 139.2ZM750.6 290V180.4L636.9 10H736.5L794.2 103.9H796.2L853.9 10H949.1L836.3 180.4V290ZM1028.3 290V10H1114V290ZM1218.7 290V84.6H1123V10H1400V84.6H1304.4V290Z"/></clipPath></defs><g clip-path="url(#c-end-d)"><image class="sky" href="img/planes.webp" x="0" y="-268" width="1440" height="803" preserveAspectRatio="xMidYMid slice"/></g></svg><svg class="end-m" viewBox="14 0 362 170" aria-hidden="true" focusable="false"><defs><clipPath id="c-end-m"><path d="M50.8 165.4Q31.3 165.4 22.6 154.7Q14 143.9 14 120.4V104.9H42.2V124.7Q42.2 130.2 43.7 133.3Q45.2 136.3 48.9 136.3Q52.8 136.3 54.3 133.8Q55.8 131.3 55.8 125.6Q55.8 118.3 54.5 113.4Q53.2 108.5 50 104.1Q46.8 99.6 41.2 93.7L28.3 80.2Q14 65.2 14 45.9Q14 25.8 22.5 15.2Q30.9 4.6 47 4.6Q66.6 4.6 74.8 16.1Q83.1 27.7 83.1 51.3H54V40.5Q54 37.2 52.4 35.4Q50.7 33.7 47.9 33.7Q44.5 33.7 42.9 35.8Q41.3 37.9 41.3 41.2Q41.3 44.5 42.9 48.4Q44.6 52.2 49.3 57.3L65.8 74.8Q70.7 80 74.9 85.8Q79 91.6 81.5 99.2Q84 106.9 84 117.9Q84 140.2 76.6 152.8Q69.2 165.4 50.8 165.4ZM89.7 164 103.5 6H151.9L165.4 164H138.4L136.4 138.5H119.2L117.4 164ZM121.3 113.3H134.2L128 32.9H126.7ZM193.9 164V112L171.1 6H199.4L207.4 59.5L215.3 6H243.5L220.8 112V164ZM280.3 164V6H307.9V164ZM330.5 164V36.3H313.6V6H376V36.3H359.1V164Z"/></clipPath></defs><g clip-path="url(#c-end-m)"><image class="sky" href="img/planes.webp" x="-26" y="-43" width="442" height="247" preserveAspectRatio="xMidYMid slice"/></g></svg></div></div>
 </main>
 <footer><div class="shell"><span>© 2026 Lawliet Huang 霄凌</span><a href="https://www.threads.com/@lawliet_huang" target="_blank" rel="noopener">Threads</a><a href="https://www.instagram.com/lawliet_huang/" target="_blank" rel="noopener">Instagram</a><a href="#top">回到最上面</a></div></footer>
 
+<script>/* 一張紙摺成紙飛機：自己寫的小型 WebGL，不用外部套件 */
+(function(){
+var L=2.8,PI=Math.PI;
+function lerp(a,b,t){return a+(b-a)*t}
+function ease(t){t=t<0?0:t>1?1:t;return t*t*(3-2*t)}
+function seg(p,a,b){return ease((p-a)/(b-a))}
+/* 沿著摺線把紙片切開；flat 是原本平鋪的位置，cur 是目前摺好的位置 */
+function split(pc,a,n){
+  var I={flat:[],cur:[],ops:pc.ops.slice()},O={flat:[],cur:[],ops:pc.ops.slice()},m=pc.cur.length;
+  for(var i=0;i<m;i++){var j=(i+1)%m,p=pc.cur[i],q=pc.cur[j],f=pc.flat[i],g=pc.flat[j],
+    dp=(p[0]-a[0])*n[0]+(p[1]-a[1])*n[1],dq=(q[0]-a[0])*n[0]+(q[1]-a[1])*n[1];
+    if(dp<=1e-6){I.cur.push(p);I.flat.push(f)} if(dp>=-1e-6){O.cur.push(p);O.flat.push(f)}
+    if((dp>1e-6&&dq<-1e-6)||(dp<-1e-6&&dq>1e-6)){var t=dp/(dp-dq),c=[lerp(p[0],q[0],t),lerp(p[1],q[1],t)],d=[lerp(f[0],g[0],t),lerp(f[1],g[1],t)];
+      I.cur.push(c);I.flat.push(d);O.cur.push(c);O.flat.push(d)}}
+  return [I.cur.length>2?I:null,O.cur.length>2?O:null]}
+function crease(a,b){var dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy),n=[-dy/l,dx/l];if(n[0]<0)n=[-n[0],-n[1]];return {a:a,n:n}}
+function build(){
+  var P=[{flat:[[0,0],[1,0],[1,L],[0,L]],cur:[[0,0],[1,0],[1,L],[0,L]],ops:[]}];
+  function fold(c,step,reflect){var R=[];P.forEach(function(pc){var s=split(pc,c.a,c.n);if(s[0])R.push(s[0]);
+    if(s[1]){s[1].ops.push({c:c,step:step});if(reflect)s[1].cur=s[1].cur.map(function(p){var d=(p[0]-c.a[0])*c.n[0]+(p[1]-c.a[1])*c.n[1];return [p[0]-2*d*c.n[0],p[1]-2*d*c.n[1]]});R.push(s[1])}});P=R}
+  fold(crease([0,L],[1,L-1]),0,true);
+  fold(crease([0,L],[1,L-2.41421]),1,true);
+  fold(crease([.03,L],[.36,0]),2,false);
+  P.forEach(function(p){p.ops.push({c:{a:[0,0],n:[1,0]},step:3})});
+  return P}
+var PCS=build(),ANG=[PI*.975,PI*.965,1.40,-1.32];
+var VS='attribute vec3 p;attribute vec3 n;attribute vec2 u;uniform mat4 M;uniform mat3 R;varying vec2 v;varying vec3 N;void main(){v=u;N=R*n;gl_Position=M*vec4(p,1.);}',
+FS='precision mediump float;varying vec2 v;varying vec3 N;uniform sampler2D T;uniform vec3 B;uniform float A;void main(){vec3 n=normalize(N);bool f=gl_FrontFacing;if(!f)n=-n;vec3 l=normalize(vec3(-.35,.75,.62));float d=.5+.5*dot(n,l);vec3 c=f?texture2D(T,v).rgb:B;c*=mix(.42,1.12,d);c+=pow(max(dot(n,normalize(vec3(.2,.5,.85))),0.),18.)*.07;gl_FragColor=vec4(min(c,1.)*A,A);}';
+function mul(a,b){var r=new Array(16);for(var i=0;i<4;i++)for(var j=0;j<4;j++){var s=0;for(var k=0;k<4;k++)s+=a[k*4+j]*b[i*4+k];r[i*4+j]=s}return r}
+function rot(x,y,z){var cx=Math.cos(x),sx=Math.sin(x),cy=Math.cos(y),sy=Math.sin(y),cz=Math.cos(z),sz=Math.sin(z);
+  var X=[1,0,0,0,0,cx,sx,0,0,-sx,cx,0,0,0,0,1],Y=[cy,0,-sy,0,0,1,0,0,sy,0,cy,0,0,0,0,1],Z=[cz,sz,0,0,-sz,cz,0,0,0,0,1,0,0,0,0,1];return mul(Y,mul(X,Z))}
+window.PaperFold=function(cv,paint){
+  var gl=cv.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true});if(!gl)return null;
+  function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
+  var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,VS));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(pr);if(!gl.getProgramParameter(pr,gl.LINK_STATUS))return null;gl.useProgram(pr);
+  var buf=gl.createBuffer(),loc={};['p','n','u'].forEach(function(k){loc[k]=gl.getAttribLocation(pr,k)});['M','R','T','B','A'].forEach(function(k){loc[k]=gl.getUniformLocation(pr,k)});
+  gl.bindBuffer(gl.ARRAY_BUFFER,buf);[['p',3,0],['n',3,12],['u',2,24]].forEach(function(a){gl.enableVertexAttribArray(loc[a[0]]);gl.vertexAttribPointer(loc[a[0]],a[1],gl.FLOAT,false,32,a[2])});
+  var tex=gl.createTexture(),tc=document.createElement('canvas');tc.width=1024;tc.height=1434;
+  gl.enable(gl.DEPTH_TEST);gl.clearColor(0,0,0,0);
+  var self={paint:function(fn){fn(tc.getContext('2d'),1024,1434);gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,tc);
+      gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE)},
+    /* p：0 平鋪，1 摺好；o：姿勢 */
+    draw:function(p,o){
+      var dpr=Math.min(devicePixelRatio||1,2),w=Math.round(cv.clientWidth*dpr),h=Math.round(cv.clientHeight*dpr);if(!w||!h)return;if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
+      gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+      var s2=seg(p,.68,1),K=[seg(p,.06,.36)*ANG[0],seg(p,.36,.68)*ANG[1],s2*ANG[2],s2*ANG[3]],V=[];
+      PCS.forEach(function(pc){
+        var pts=pc.flat.map(function(f){var x=f[0],y=f[1],z=0;pc.ops.forEach(function(op){var a=op.c.a,n=op.c.n,t=K[op.step],s=(x-a[0])*n[0]+(y-a[1])*n[1],c=Math.cos(t),q=Math.sin(t),s1=s*c-z*q;z=s*q+z*c;x+=(s1-s)*n[0];y+=(s1-s)*n[1]});return [x,y-L*.5,z]});
+        for(var side=1;side>=-1;side-=2){
+          var a=pts[0],b,c;for(var i=1;i<pts.length-1;i++){b=pts[i];c=pts[i+1];
+            var tri=side>0?[0,i,i+1]:[0,i+1,i],q=tri.map(function(k){return [pts[k][0]*side,pts[k][1],pts[k][2]]});
+            var ux=q[1][0]-q[0][0],uy=q[1][1]-q[0][1],uz=q[1][2]-q[0][2],vx=q[2][0]-q[0][0],vy=q[2][1]-q[0][1],vz=q[2][2]-q[0][2],nx=uy*vz-uz*vy,ny=uz*vx-ux*vz,nz=ux*vy-uy*vx,l=Math.hypot(nx,ny,nz)||1;
+            tri.forEach(function(k,j){V.push(q[j][0],q[j][1],q[j][2],nx/l,ny/l,nz/l,.5+pc.flat[k][0]*side*.5,pc.flat[k][1]/L)})}}});
+      var R=rot(o.rx,o.ry,o.rz),asp=w/h,F=1/Math.tan(.30),nr=.1,fr=60,P=[F/asp,0,0,0,0,F,0,0,0,0,(fr+nr)/(nr-fr),-1,0,0,2*fr*nr/(nr-fr),0],
+        T=[1,0,0,0,0,1,0,0,0,0,1,0,o.x*asp*o.d*.31,o.y*o.d*.31,-o.d,1];
+      gl.uniformMatrix4fv(loc.M,false,new Float32Array(mul(P,mul(T,R))));gl.uniformMatrix3fv(loc.R,false,new Float32Array([R[0],R[1],R[2],R[4],R[5],R[6],R[8],R[9],R[10]]));
+      gl.uniform3f(loc.B,.70,.155,.075);gl.uniform1f(loc.A,1);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(V),gl.DYNAMIC_DRAW);gl.drawArrays(gl.TRIANGLES,0,V.length/8)}};
+  self.paint(paint);return self};
+window.PaperFold.lerp=lerp;window.PaperFold.seg=seg;
+})();
+</script>
 <script>
 (function(){
   var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -257,6 +407,54 @@ footer span{margin-right:auto}
     var done=function(t){b.textContent=t;setTimeout(function(){b.textContent='複製信箱'},2200)};
     if(navigator.clipboard) navigator.clipboard.writeText('ianhuang.tw@gmail.com').then(function(){done('已複製信箱')},function(){done('請手動複製')}); else done('請手動複製');
   });
+  // 摺紙：紙上寫的是每天的雜事，捲動時摺成飛機
+  var F=window.PaperFold,lerp=F.lerp,seg=F.seg,CJK='"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+  function near(el,cb){if(!('IntersectionObserver' in window)){cb(true);return}new IntersectionObserver(function(e){cb(e[e.length-1].isIntersecting)},{rootMargin:'120px'}).observe(el)}
+  function base(c,w,h){c.fillStyle='#CF3318';c.fillRect(0,0,w,h);c.fillStyle='#F6EFE1';c.textBaseline='top'}
+  function chores(c,w,h){base(c,w,h);c.font='900 118px '+CJK;['會議紀錄','每週報表','篩履歷','改簡報','同一題，','回第八遍','更新制度','教新人'].forEach(function(s,i){c.fillText(s,64,60+i*166)})}
+  var trip=document.querySelector('.fly'),cv=document.getElementById('sheet'),up=document.querySelector('.skyup'),st=[].slice.call(document.querySelectorAll('.steps li')),big=F(cv,chores),live=false,last=-1,wide=matchMedia('(min-width:901px)');
+  if(!big)cv.style.display='none';
+  function prog(){var r=trip.getBoundingClientRect(),n=r.height-innerHeight;return n>0?Math.max(0,Math.min(1,-r.top/n)):0}
+  function pose(t,a){ // t：整段進度
+    var f=seg(t,.03,.74),g=seg(t,.74,1),m=wide.matches,s=Math.sin(a/900);
+    return [Math.min(1,Math.max(0,(t-.08)/.62)),{rx:lerp(lerp(-.16,-.45,seg(t,0,.45)),-1.02,seg(t,.5,.74))+s*.03+g*.1,ry:lerp(.38,.12,f)+s*.05-g*.5,rz:lerp(.09,-.92,seg(t,.5,.74))+s*.02-g*.12,x:lerp(0,m?.95:1.5,g*g),y:lerp(m?-.02:0,1.75,g*g)+s*.02,d:lerp(lerp(m?6.6:7.4,m?5.3:6.2,seg(t,.5,.74)),15,g)}]}
+  function show(t){var k=t<.3?0:t<.66?1:2;st.forEach(function(e,i){e.classList.toggle('on',i===k)});up.style.opacity=seg(t,.62,.86)}
+  function loop(now){if(!live)return;var t=prog();last=last<0?t:lerp(last,t,.16);show(last);if(big){var q=pose(last,now);big.draw(q[0],q[1])}requestAnimationFrame(loop)}
+  if(calm){st.forEach(function(e){e.classList.add('on')});var still=function(){if(big)big.draw(1,{rx:-1.02,ry:.1,rz:-.9,x:0,y:0,d:6})};still();addEventListener('resize',still)}
+  else near(trip,function(v){if(v&&!live){live=true;requestAnimationFrame(loop)}else if(!v)live=false});
+  // 疊紙：內容比螢幕高時，先讓人看完再被下一張蓋住
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  function fit(){cards.forEach(function(c){c.style.top=Math.min(62,innerHeight-c.offsetHeight)+'px'})}fit();addEventListener('resize',fit);addEventListener('load',fit);
+  // 產品：滑過、點到或用鍵盤移到就打開
+  var doors=[].slice.call(document.querySelectorAll('.door'));
+  doors.forEach(function(d){function open(){if(d.classList.contains('on'))return;doors.forEach(function(o){o.classList.toggle('on',o===d);if(wide.matches)o.tabIndex=o===d?-1:0})}
+    d.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&wide.matches)open()});d.addEventListener('click',open);d.addEventListener('focus',open);if(!d.classList.contains('on')&&wide.matches)d.tabIndex=0});
+  // 郵票：拖著玩，放開會彈回來
+  document.querySelectorAll('.s').forEach(function(s){var o=null;
+    s.addEventListener('pointerdown',function(e){o=[e.clientX,e.clientY];s.setPointerCapture(e.pointerId);s.classList.add('drag');s.style.setProperty('--k',1.08)});
+    s.addEventListener('pointermove',function(e){if(!o)return;var x=e.clientX-o[0],y=e.clientY-o[1];s.style.setProperty('--x',x+'px');s.style.setProperty('--y',y+'px');s.style.setProperty('--r',Math.max(-24,Math.min(24,x/9))+'deg')});
+    function drop(){if(!o)return;o=null;s.classList.remove('drag');['--x','--y','--r','--k'].forEach(function(k){s.style.removeProperty(k)})}
+    s.addEventListener('pointerup',drop);s.addEventListener('pointercancel',drop)});
+  // 音樂：會跟著滑鼠起伏的聲波
+  (function(){var w=document.getElementById('wave'),x=w.getContext('2d'),box=w.parentNode,on=false,mx=.5,amp=.5;
+    box.addEventListener('pointermove',function(e){var r=box.getBoundingClientRect();mx=(e.clientX-r.left)/r.width;amp=1});
+    function draw(n){var W=w.width=w.clientWidth,H=w.height=w.clientHeight,c=Math.round(W/13);amp=lerp(amp,.5,.012);x.clearRect(0,0,W,H);
+      for(var i=0;i<c;i++){var u=i/c,q=Math.exp(-Math.pow((u-mx)*4,2)),v=.10+.10*Math.abs(Math.sin(i*.55+n/520)*Math.sin(i*.17-n/760))+q*amp*.62*Math.abs(Math.sin(i*.9+n/210)*.7+.3);x.fillStyle=i%7===0?'rgba(255,122,85,.9)':'rgba(255,185,138,.5)';x.fillRect(i*13,H-H*v,6,H*v)}}
+    function go(n){if(!on)return;draw(n);requestAnimationFrame(go)}
+    if(calm)draw(0);else near(box,function(v){if(v&&!on){on=true;requestAnimationFrame(go)}else if(!v)on=false})})();
+  // 信紙：把寫的字印在紙上，送出時摺成飛機，再打開信箱（內容只留在自己的裝置）
+  (function(){var c=document.getElementById('letter'),f=document.getElementById('send'),m=document.getElementById('msg'),on=false,t0=0,txt='';
+    function note(x,w,h){base(x,w,h);x.font='900 104px '+CJK;var s=txt||'寫下你想做的事',l='',y=80;for(var i=0;i<s.length;i++){if(s[i]==='\n'||x.measureText(l+s[i]).width>w-130){x.fillText(l,64,y);y+=146;l=s[i]==='\n'?'':s[i]}else l+=s[i]}x.fillText(l,64,y);x.font='700 46px '+CJK;x.fillText('給 霄凌',64,h-120)}
+    var p=F(c,note);if(!p)c.style.display='none';
+    function mail(){location.href='mailto:ianhuang.tw@gmail.com?subject='+encodeURIComponent('合作邀約')+'&body='+encodeURIComponent((txt?'我想做的事：'+txt:'我想做的事：')+'\n\n公司或單位：\n大概的時間：\n')}
+    m.addEventListener('input',function(){txt=m.value.trim();if(p){p.paint(note);if(calm)rest()}});
+    function rest(){if(p)p.draw(0,{rx:-.2,ry:.3,rz:.06,x:0,y:0,d:6.4})}
+    function go(n){if(!on)return;var k=t0?(n-t0)/2600:0,a=Math.sin(n/1000),q=seg(k,.02,.62),g=seg(k,.66,1),r=seg(k,.4,.64);
+      p.draw(Math.min(1,k/.62),{rx:lerp(-.2,-1.02,r)+a*.04,ry:lerp(.3,.1,q)+a*.07-g*.4,rz:lerp(.06,-.92,r)+a*.02,x:lerp(0,1.6,g*g),y:lerp(0,1.7,g*g)+a*.02,d:lerp(6.4,13,g)});
+      if(k>=1){t0=0;mail()}requestAnimationFrame(go)}
+    if(calm){rest();addEventListener('resize',rest)}else if(p)near(c,function(v){if(v&&!on){on=true;requestAnimationFrame(go)}else if(!v)on=false});
+    f.addEventListener('submit',function(e){e.preventDefault();txt=m.value.trim();if(calm||!p||!on)mail();else if(!t0)t0=performance.now()});
+    if(document.fonts)document.fonts.load('900 100px "Noto Sans TC"','會議紀錄每週報表篩履歷改簡報同一題，回第八遍更新制度教新人寫下你想做的事給霄凌').then(function(){if(big)big.paint(chores);if(p){p.paint(note);if(calm)rest()}if(calm&&still)still()})})();
   // 手機選單點了就收起來
   var m=document.querySelector('.more');m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false});
   document.addEventListener('click',function(e){if(!m.contains(e.target))m.open=false});
